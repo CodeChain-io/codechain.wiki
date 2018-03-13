@@ -22,3 +22,13 @@ use super::header::{Header, Seal};
 use super::machine::{LiveBlock, Transactions};
 use super::transaction::{UnverifiedTransaction, SignedTransaction, TransactionError};
 ```
+
+# Rename codechain packages
+
+Reduce `codechain_` prefix in package name to `c`.
+
+```
+extern crate codechain_crypto as ccrypto;
+extern crate codechain_io as cio;
+extern crate codechain_types as ctypes;
+```
