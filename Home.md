@@ -1,3 +1,6 @@
+# Design
+* [[CodeChain Consensus Algorithm]]
+
 # Specification
 * [CodeChain Requirements and Specification](https://docs.google.com/presentation/d/1ZSNglFJZWYinZo1ouiy6P9IhOg6ER2ux7gTYx2nqbfg/edit#slide=id.p)
 
