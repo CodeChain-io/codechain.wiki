@@ -1,5 +1,7 @@
 # Design Goal
-It is impossible to provide more than 2 out of 3 guarantees in distributed data systems: availability, consistency, and partition tolerance. CodeChain choose consistency over availability.
+* **Consistency**: It is impossible to provide more than 2 out of 3 guarantees in distributed data systems: availability, consistency, and partition tolerance. CodeChain choose consistency over availability.
+* **Accountability**:  Safety faults must be perfectly attributable.
+
 
 # Terminology
 
