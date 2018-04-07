@@ -1,7 +1,7 @@
 # Design Goal
 * **Consistency**: It is impossible to provide more than 2 out of 3 guarantees in distributed data systems: availability, consistency, and partition tolerance. CodeChain choose consistency over availability.
 * **Accountability**:  Safety faults must be perfectly attributable.
-* **Finality**
+* **Instant Finality**: Transactions are never reverted once they are included in the block.
 
 
 # Terminology
