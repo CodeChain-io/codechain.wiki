@@ -1,3 +1,6 @@
+# Design Goal
+It is impossible to provide more than 2 out of 3 guarantees in distributed data systems: availability, consistency, and partition tolerance. CodeCahin choose consistency over availability.
+
 # Terminology
 
 * **Validator**: Block validation participant.
