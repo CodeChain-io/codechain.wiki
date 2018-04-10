@@ -7,6 +7,8 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 * Built-in support for multiple digital assets
 * No transaction fees for users
 * Programmability through CodeChain script language
+* Sidechain with pluggable consensus mechanism
+* Horizontal scaling through interledger protocol
 
 # Run
 
