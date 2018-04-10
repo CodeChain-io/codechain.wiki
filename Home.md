@@ -2,7 +2,7 @@
 
 CodeChain is a programmable blockchain supporting multiple asset types. You can instantly create new digital assets and use them for your services.
 
-# Features
+# Key Features
 
 * Built-in support for multiple digital assets
 * No transaction fees for users
