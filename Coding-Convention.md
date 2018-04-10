@@ -44,8 +44,17 @@ use super::transaction::{UnverifiedTransaction, SignedTransaction, TransactionEr
 
 Reduce `codechain_` prefix in package name to `c`.
 
-```
+```rust
 extern crate codechain_crypto as ccrypto;
 extern crate codechain_io as cio;
 extern crate codechain_types as ctypes;
+```
+
+## Add unique prefix to common names when exporting symbols
+
+For example, `kademlia` module exports `Config` and `Extension` as `KademliaConfig` and `KademliaExtension` respectively to avoid confusion.
+
+```rust
+pub use self::config::Config as KademliaConfig;
+pub use self::extension::Extension as KademliaExtension;
 ```
