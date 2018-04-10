@@ -1,3 +1,13 @@
+# Run
+
+You can run CodeChain with `cargo run` command.
+
+```
+cargo run
+```
+
+If you want to change the default behavior of CodeChain, refer to [[How to Run]].
+
 # Design
 * [[CodeChain Consensus Algorithm]]
 
