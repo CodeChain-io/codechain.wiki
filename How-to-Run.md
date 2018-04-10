@@ -1,5 +1,3 @@
-# How to test
-
 You can specify db path and port number using `--db-path` and `--port` command line options. Make sure they do not overlap when running multiple CodeChain instances on a single machine.
 
 ```
