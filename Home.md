@@ -6,5 +6,8 @@
 
 * [CodeChain Specification](https://docs.google.com/document/d/113LaAfFljEBwLD7T947HrC0lvOQaE6HnWpM8mJJFdUo/edit#)
 
+# Coding Convention
+Follow CodeChain [[Coding Convention]].
+
 # Schedule
 [CodeChain Schedule](https://docs.google.com/spreadsheets/d/1Z0fTEvKw-9eDSgemprnJvcOsGUbMk74GG3w_LDaJz-8/edit#gid=0)
