@@ -1,4 +1,21 @@
-# Imports order
+# Formatting Tool
+
+Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly version of `rustfmt`.
+
+```
+rustup toolchain install nightly
+rustup component add rustfmt-preview --toolchain nightly
+```
+
+To run `rustfmt`,
+
+```sh
+cargo +nightly fmt
+```
+
+# Coding convention
+
+## Imports order
 
 Group imports into 3 groups:
 
@@ -23,7 +40,7 @@ use super::machine::{LiveBlock, Transactions};
 use super::transaction::{UnverifiedTransaction, SignedTransaction, TransactionError};
 ```
 
-# Rename codechain packages
+## Rename codechain packages
 
 Reduce `codechain_` prefix in package name to `c`.
 
