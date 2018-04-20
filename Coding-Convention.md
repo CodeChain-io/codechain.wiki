@@ -15,7 +15,7 @@ cargo +nightly fmt
 
 ### post-commit Git Hook
 
-It's recommended to put the below script file to `.git/hooks/post-commit` or other hook(such as pre-push). It will let you know breaking points without modifying any files.
+It's recommended to put the below script file to `.git/hooks/post-commit` or another hook(such as pre-push). It will let you know the breaking points without modifying any files.
 
 ```sh
 #!/bin/sh
