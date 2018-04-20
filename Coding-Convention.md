@@ -13,6 +13,15 @@ To run `rustfmt`,
 cargo +nightly fmt
 ```
 
+### post-commit Git Hook
+
+It's recommended to put the below script file to `.git/hooks/post-commit` or other hook(such as pre-push). It will let you know breaking points without modifying any files.
+
+```sh
+#!/bin/sh
+cargo +nightly fmt -- --write-mode=diff
+```
+
 # Coding convention
 
 ## Imports order
