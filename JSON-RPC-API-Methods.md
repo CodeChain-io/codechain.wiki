@@ -1,6 +1,6 @@
 - ping
 - chain_sendSignedTransaction(UnverifiedTransaction) -> H256
 - chain_getTransactionInvoice(H256) -> Option<Invoice>
-- chain_getTransactionCount(Address) -> int
+- chain_getTransactionCount(Address) -> usize
 - net_connect(SocketAddr) -> ()
 - net_ecdhe(SocketAddr) -> ()
