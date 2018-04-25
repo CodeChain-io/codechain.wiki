@@ -1,0 +1,5 @@
+- ping
+- chain_sendSignedTransaction
+- chain_getTransactionInvoice
+- chain_getTransactionCount
+- 
