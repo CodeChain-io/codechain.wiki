@@ -1,16 +1,16 @@
 # Formatting Tool
 
-Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly version of `rustfmt`.
+Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2018-05-07 version of `rustfmt`.
 
 ```
-rustup toolchain install nightly
-rustup component add rustfmt-preview --toolchain nightly
+rustup toolchain install nightly-2018-05-07
+rustup component add rustfmt-preview --toolchain nightly-2018-05-07
 ```
 
 To run `rustfmt`,
 
 ```sh
-cargo +nightly fmt
+cargo +nightly-2018-05-07 fmt
 ```
 
 ### post-commit Git Hook
@@ -19,7 +19,7 @@ It's recommended to put the below script file to `.git/hooks/post-commit` or ano
 
 ```sh
 #!/bin/sh
-cargo +nightly fmt -- --write-mode=diff
+cargo +nightly-2018-05-07 fmt -- --write-mode=diff
 ```
 
 # Coding convention
