@@ -1,4 +1,4 @@
-In the current version, it's only supported through HTTP.
+[JSON-RPC 2.0](http://www.jsonrpc.org/specification). 
 
 # CLI options for JSON-RPC
 
@@ -6,6 +6,8 @@ In the current version, it's only supported through HTTP.
    > Do not run jsonrpc.
  * `--jsonrpc-port <PORT>`
    > Listen for rpc connections on PORT. [default: 8080]
+
+In the current version, it's only supported through HTTP.
 
 # List of methods
 
@@ -16,7 +18,7 @@ In the current version, it's only supported through HTTP.
  * [chain_getBlockNumber](#chain_getblocknumber)
  * chain_getBlockHash
  * chain_getBlockByHash
- * ~~chain_getBlockByNumber~~
+ * (Not implemented) chain_getBlockByNumber
  * chain_sendSignedParcel
  * chain_getParcel
  * chain_getParcelInvoices
@@ -37,9 +39,9 @@ In the current version, it's only supported through HTTP.
 
 
 ## chain_getBlockNumber
-Description: `TBA`
+Gets number of best block.
 
-Params: `TBA`
+Params: 
 
 Return Type: `TBA`
 
