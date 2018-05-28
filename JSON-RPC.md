@@ -1,4 +1,4 @@
-In the current version, only HTTP supported through --rpc
+In the current version, it's only supported through HTTP.
 
 # CLI options for JSON-RPC
 
@@ -25,14 +25,94 @@ In the current version, only HTTP supported through --rpc
  * chain_getAsset
  * chain_getNonce
  * chain_getBalance
-
+***
  * (Not implemented) net_peerCount
  * (Not implemented) net_id
  * (Not implemented) add_node
  * (Not implemented) remove_node
-
+***
  * devel_getStateTrieKeys
  * devel_getStateTrieValue
 
 
 
+## chain_getBlockNumber
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getBlockHash
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getBlockByHash
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_sendSignedParcel
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getParcel
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getAssetScheme
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getAsset
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getNonce
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
+
+## chain_getBalance
+Description: `TBA`
+
+Params: `TBA`
+
+Return Type: `TBA`
+
+Example: `TBA`
