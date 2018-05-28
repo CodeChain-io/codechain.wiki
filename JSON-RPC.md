@@ -30,8 +30,8 @@ In the current version, it's only supported through HTTP.
 ***
  * (Not implemented) net_peerCount
  * (Not implemented) net_id
- * (Not implemented) add_node
- * (Not implemented) remove_node
+ * (Not implemented) net_addNode
+ * (Not implemented) net_removeNode
 ***
  * devel_getStateTrieKeys
  * devel_getStateTrieValue
