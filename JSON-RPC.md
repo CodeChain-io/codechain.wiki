@@ -14,7 +14,7 @@ In the current version, it's only supported through HTTP.
  * ping
  * (Not implemented) version
  * (Not implemented) syncStatus
-
+***
  * [chain_getBlockNumber](#chain_getblocknumber)
  * chain_getBlockHash
  * chain_getBlockByHash
