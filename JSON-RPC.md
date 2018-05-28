@@ -45,12 +45,17 @@ Params: No parameters needed
 
 Return Type: `number`
 
-Example
+Request Example
 ```
-  curl 
-    -H 'Content-Type=application/json;'
-    -d '{"jsonrpc": "2.0", "method": "chain_getBlockNumber", "params": [], "id": 15324}'
-    http://localhost:8080
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getBlockNumber", "params": [], "id": 12321}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":1,"id":12321}
 ```
 
 ## chain_getBlockHash
