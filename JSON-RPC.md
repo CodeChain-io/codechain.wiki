@@ -50,13 +50,13 @@ Request Example
 ```
   curl \
     -H 'Content-Type: application/json' \
-    -d '{"jsonrpc": "2.0", "method": "chain_getBlockNumber", "params": [], "id": 12321}' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getBlockNumber", "params": [], "id": null}' \
     localhost:8080
 ```
 
 Response Example
 ```
-{"jsonrpc":"2.0","result":1,"id":12321}
+{"jsonrpc":"2.0","result":1,"id":null}
 ```
 
 ## chain_getBlockHash
