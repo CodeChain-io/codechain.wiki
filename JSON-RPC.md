@@ -41,11 +41,17 @@ In the current version, it's only supported through HTTP.
 ## chain_getBlockNumber
 Gets number of best block.
 
-Params: 
+Params: No parameters needed
 
-Return Type: `TBA`
+Return Type: `number`
 
-Example: `TBA`
+Example
+```
+  curl 
+    -H 'Content-Type=application/json;'
+    -d '{"jsonrpc": "2.0", "method": "chain_getBlockNumber", "params": [], "id": 15324}'
+    http://localhost:8080
+```
 
 ## chain_getBlockHash
 Description: `TBA`
