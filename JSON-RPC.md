@@ -37,6 +37,7 @@ In the current version, it's only supported through HTTP.
  * devel_getStateTrieValue
 
 
+# Specification
 
 ## chain_getBlockNumber
 Gets number of best block.
