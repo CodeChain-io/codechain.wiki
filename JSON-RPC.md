@@ -1,4 +1,4 @@
-[JSON-RPC 2.0](http://www.jsonrpc.org/specification). 
+[JSON-RPC 2.0](http://www.jsonrpc.org/specification)
 
 # CLI options for JSON-RPC
 
