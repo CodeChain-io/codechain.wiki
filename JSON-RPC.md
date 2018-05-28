@@ -13,7 +13,7 @@ In the current version, it's only supported through HTTP.
  * (Not implemented) version
  * (Not implemented) syncStatus
 
- * chain_getBlockNumber
+ * [chain_getBlockNumber](#chain_getblocknumber)
  * chain_getBlockHash
  * chain_getBlockByHash
  * ~~chain_getBlockByNumber~~
