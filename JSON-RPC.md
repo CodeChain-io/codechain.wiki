@@ -11,9 +11,7 @@ In the current version, it's only supported through HTTP.
 
 # List of methods
 
- * ping
- * (Not implemented) version
- * (Not implemented) syncStatus
+ * [ping](#ping)
 ***
  * [chain_getBlockNumber](#chain_getblocknumber)
  * [chain_getBlockHash](#chain_getblockhash)
@@ -38,6 +36,9 @@ In the current version, it's only supported through HTTP.
 
 # Specification
 
+## ping
+Sends ping to check whether CodeChain's RPC server is responding or not
+
 ## chain_getBlockNumber
 Gets number of best block.
 
@@ -59,7 +60,7 @@ Response Example
 ```
 
 ## chain_getBlockHash
-Description: Gets block hash of given block number
+Gets block hash of given block number
 
 Params:
  1. n - `number`
@@ -80,7 +81,7 @@ Response Example
 ```
 
 ## chain_getBlockByHash
-Description: Gets block by given block hash
+Gets block by given block hash
 
 Params:
  1. hash: `string`
@@ -145,7 +146,7 @@ Response Example
 ```
 
 ## chain_sendSignedParcel
-Description: Sends SignedParcel to CodeChain's network.
+Sends SignedParcel to CodeChain's network.
 
 Params: 
  1. bytes: `string` - RLP encoded hex string of SignedParcel
@@ -166,7 +167,7 @@ Response Example
 ```
 
 ## chain_getParcel
-Description: Gets SignedParcel of given hash. Else returns null.
+Gets SignedParcel of given hash. Else returns null.
 
 Params:
  1. parcel hash - `string`
@@ -217,7 +218,7 @@ Response Example
 ```
 
 ## chain_getAssetScheme
-Description: Gets asset scheme of given hash of AssetMintTransaction.
+Gets asset scheme of given hash of AssetMintTransaction.
 
 Params:
  1. transaction hash - `string`
@@ -245,7 +246,7 @@ Response Example
 ```
 
 ## chain_getAsset
-Description: Gets asset of given transaction hash and index.
+Gets asset of given transaction hash and index.
 
 Params:
  1. transaction hash - `string`
@@ -276,7 +277,7 @@ Response Example
 ```
 
 ## chain_getNonce
-Description: Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the most recent block.
+Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the most recent block.
 
 Params:
  1. address: `hash`
@@ -298,7 +299,7 @@ Response Example
 ```
 
 ## chain_getBalance
-Description: Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the most recent block.
+Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the most recent block.
 
 Params:
  1. address: `hash`
