@@ -1,5 +1,3 @@
-# CodeChain Code of Conduct
-
 CodeChain strongly values contributors from anywhere, regardless of gender, sexual orientation, disability, physical appearance, body size, race, or religion. As a result, the CodeChain team has agreed to and enforces this code of conduct in order to provide a harassment-free experience for everyone who participates in the development of CodeChain.
 
 ### Summary
