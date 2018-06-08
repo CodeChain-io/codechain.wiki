@@ -39,6 +39,23 @@ In the current version, it's only supported through HTTP.
 ## ping
 Sends ping to check whether CodeChain's RPC server is responding or not
 
+Params: No parameters
+
+Return Type: `string`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "ping", "params": [], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":"pong","id":null}
+```
+
 ## chain_getBlockNumber
 Gets number of best block.
 
@@ -215,6 +232,49 @@ Response Example
   }],
   "v":0
 },"id":null}
+```
+
+## chain_getParcelInvoices
+Gets invoices of a parcel of given hash
+
+Params:
+ 1. parcel hash - `string`
+
+Return Type: Array of `invoice object`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getParcelInvoices", "params": ["0x32475166eaf40ab2f35e65b079da13a8e47406a3a427f647b094de3cbbf354d9"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":[{"outcome":"Success"}],"id":null}
+```
+
+## chain_getTransactionInvoice
+Gets an invoice of a transaction of given hash
+
+Params:
+ 1. transaction hash - `string`
+
+Return Type: `null` or `invoice object`
+ - outcome: `Success` or `Failed`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getTransactionInvoice", "params": ["0x24df02abcd4e984e90253dc344e89b8431bbb319c66643bfef566dfdf46ec6bc"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":{"outcome":"Success"},"id":null}
 ```
 
 ## chain_getAssetScheme
