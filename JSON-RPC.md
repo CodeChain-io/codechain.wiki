@@ -149,11 +149,22 @@ Response Example
 Description: Sends SignedParcel to CodeChain's network.
 
 Params: 
- 1. bytes: `string`
+ 1. bytes: `string` - RLP encoded hex string of SignedParcel
 
-Return Type: `string`
+Return Type: `string` - parcel hash
 
-Example: `TBA`
+Request Example:
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_sendSignedParcel", "params": ["0xf847580ac01101a04added296a0ec211dee378fc5e5979e4c3f35dc224994b6d954686f58600bf28a06899d4abe3241b254a5b461c4459c31e32bf04b96afbbc42a40620bd61d3c56c"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":"0x535e38a332464a9d4d308504ec33d92e4ea7a44c1141231a98ccdd962e9627b3","id":null}
+```
 
 ## chain_getParcel
 Description: Gets SignedParcel of given hash. Else returns null.
