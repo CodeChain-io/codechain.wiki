@@ -1,5 +1,3 @@
-# Coding convention
-
 ## Imports order
 
 Group imports into 3 groups:
