@@ -60,13 +60,24 @@ Response Example
 ```
 
 ## chain_getBlockHash
-Description: `TBA`
+Description: Gets block hash of given block number
 
-Params: `TBA`
+Params: `number`
 
-Return Type: `TBA`
+Return Type: `string`
 
-Example: `TBA`
+Request Example:
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getBlockHash", "params": [1], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":"0x56642f04d519ae3262c7ba6facf1c5b11450ebaeb7955337cfbc45420d573077","id":null}
+```
 
 ## chain_getBlockByHash
 Description: `TBA`
