@@ -148,7 +148,8 @@ Response Example
 ## chain_sendSignedParcel
 Description: Sends SignedParcel to CodeChain's network.
 
-Params: `TBA`
+Params: 
+ 1. bytes: `string`
 
 Return Type: `string`
 
@@ -157,11 +158,53 @@ Example: `TBA`
 ## chain_getParcel
 Description: Gets SignedParcel of given hash. Else returns null.
 
-Params: `TBA`
+Params:
+ 1. parcel hash - `string`
 
-Return Type: `TBA`
+Return Type: `parcel object`
+ - blockHash: `string`
+ - blockNumber: `number`
+ - fee: `string`
+ - hash: `string`
+ - networkId: `number`
+ - nonce: `string`
+ - parcelIndex: `number`
+ - r: `string`
+ - s: `string`
+ - v: `number`
+ - transactions: Array of `transaction object`
 
-Example: `TBA`
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getParcel", "params": ["0x8ae3363ccdcc02d8d662d384deee34fb89d1202124e8065f0d6c84ab31e68d8a"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":{
+  "blockHash":"0x56642f04d519ae3262c7ba6facf1c5b11450ebaeb7955337cfbc45420d573077",
+  "blockNumber":1,
+  "fee":"0xa",
+  "hash":"0x8ae3363ccdcc02d8d662d384deee34fb89d1202124e8065f0d6c84ab31e68d8a",
+  "networkId":17,
+  "nonce":"0x0",
+  "parcelIndex":0,
+  "r":"0x22605d6b9fb713d3a415e02eeed8b4a630e0d867c91bf7d9b7721f94159c0fe1",
+  "s":"0x772f19f1c27f1db8b28289caa9e99ad756878fd56b2415c25cd47cc737f7e0c2",
+  "transactions":[{
+    "payment":{
+      "nonce":"0x1",
+      "receiver":"0xa6594b7196808d161b6fb137e781abbc251385d9",
+      "sender":"0xa6594b7196808d161b6fb137e781abbc251385d9",
+      "value":"0x0"
+    }
+  }],
+  "v":0
+},"id":null}
+```
 
 ## chain_getAssetScheme
 Description: Gets asset scheme of given hash of AssetMintTransaction.
@@ -184,17 +227,43 @@ Example: `TBA`
 ## chain_getNonce
 Description: Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the most recent block.
 
-Params: `TBA`
+Params:
+ 1. address: `hash`
+ 2. block number: `number` or `null`
 
 Return Type: `string`
 
-Example: `TBA`
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getNonce", "params": ["0xa6594b7196808d161b6fb137e781abbc251385d9", null], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":"0x54","id":null}
+```
 
 ## chain_getBalance
 Description: Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the most recent block.
 
-Params: `TBA`
+Params:
+ 1. address: `hash`
+ 2. block number: `number` or `null`
 
 Return Type: `string`
 
-Example: `TBA`
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getBalance", "params": ["0xa6594b7196808d161b6fb137e781abbc251385d9", null], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":"0xe8d4a50dd0","id":null}
+```
