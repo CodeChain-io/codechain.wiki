@@ -1,27 +1,3 @@
-# Formatting Tool
-
-Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2018-05-07 version of `rustfmt`.
-
-```
-rustup toolchain install nightly-2018-05-07
-rustup component add rustfmt-preview --toolchain nightly-2018-05-07
-```
-
-To run `rustfmt`,
-
-```sh
-cargo +nightly-2018-05-07 fmt
-```
-
-### post-commit Git Hook
-
-It's recommended to put the below script file to `.git/hooks/post-commit` or another hook(such as pre-push). It will let you know the breaking points without modifying any files.
-
-```sh
-#!/bin/sh
-cargo +nightly-2018-05-07 fmt -- --write-mode=diff
-```
-
 # Coding convention
 
 ## Imports order
@@ -66,4 +42,28 @@ For example, `kademlia` module exports `Config` and `Extension` as `KademliaConf
 ```rust
 pub use self::config::Config as KademliaConfig;
 pub use self::extension::Extension as KademliaExtension;
+```
+
+# Formatting Tool
+
+Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2018-05-07 version of `rustfmt`.
+
+```
+rustup toolchain install nightly-2018-05-07
+rustup component add rustfmt-preview --toolchain nightly-2018-05-07
+```
+
+To run `rustfmt`,
+
+```sh
+cargo +nightly-2018-05-07 fmt
+```
+
+### post-commit Git Hook
+
+It's recommended to put the below script file to `.git/hooks/post-commit` or another hook(such as pre-push). It will let you know the breaking points without modifying any files.
+
+```sh
+#!/bin/sh
+cargo +nightly-2018-05-07 fmt -- --write-mode=diff
 ```
