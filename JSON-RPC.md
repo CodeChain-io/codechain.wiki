@@ -24,6 +24,7 @@ In the current version, it's only supported through HTTP.
  * [chain_getAsset](#chain_getasset)
  * [chain_getNonce](#chain_getnonce)
  * [chain_getBalance](#chain_getbalance)
+ * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
  * (Not implemented) net_peerCount
  * (Not implemented) net_id
@@ -378,4 +379,43 @@ Request Example
 Response Example
 ```
 {"jsonrpc":"2.0","result":"0xe8d4a50dd0","id":null}
+```
+
+## chain_getPendingParcels
+Gets pending parcels including the parcels in parcel queue and unconfirmed blocks
+
+Params: No parameters
+
+Return Type: Array of `parcel object`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getPendingParcels", "params": [], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":[{
+  "blockHash":null,
+  "blockNumber":null,
+  "fee":"0xa",
+  "hash":"0x8ae3363ccdcc02d8d662d384deee34fb89d1202124e8065f0d6c84ab31e68d8a",
+  "networkId":17,
+  "nonce":"0x0",
+  "parcelIndex":null,
+  "r":"0x22605d6b9fb713d3a415e02eeed8b4a630e0d867c91bf7d9b7721f94159c0fe1",
+  "s":"0x772f19f1c27f1db8b28289caa9e99ad756878fd56b2415c25cd47cc737f7e0c2",
+  "transactions":[{
+    "payment":{
+      "nonce":"0x1",
+      "receiver":"0xa6594b7196808d161b6fb137e781abbc251385d9",
+      "sender":"0xa6594b7196808d161b6fb137e781abbc251385d9",
+      "value":"0x0"
+    }
+  }],
+  "v":0
+}],"id":null}
 ```
