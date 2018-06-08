@@ -1,25 +1,5 @@
 # CodeChain
-
 CodeChain is a programmable blockchain supporting multiple asset types. You can instantly create new digital assets and use them for your services.
-
-# Key Features
-
-* Built-in support for multiple digital assets
-* True randomness source for probabilistic transactions
-* No transaction fees for users
-* Programmability through CodeChain script language
-* Sidechain with pluggable consensus mechanism
-* Horizontal scaling through interledger protocol
-
-# Run
-
-You can run CodeChain with `cargo run` command.
-
-```
-cargo run
-```
-
-If you want to change the default behavior of CodeChain, refer to [[How to Run]].
 
 # Design
 * [[CodeChain Consensus Algorithm]]
@@ -31,6 +11,3 @@ If you want to change the default behavior of CodeChain, refer to [[How to Run]]
 
 # Coding Convention
 Follow CodeChain [[Coding Convention]].
-
-# Schedule
-[CodeChain Schedule](https://docs.google.com/spreadsheets/d/1Z0fTEvKw-9eDSgemprnJvcOsGUbMk74GG3w_LDaJz-8/edit#gid=0)
