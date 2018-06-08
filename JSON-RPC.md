@@ -27,11 +27,6 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
- * (Not implemented) net_peerCount
- * (Not implemented) net_id
- * (Not implemented) net_addNode
- * (Not implemented) net_removeNode
-***
  * devel_getStateTrieKeys
  * devel_getStateTrieValue
 
