@@ -145,16 +145,16 @@ Response Example
 ```
 
 ## chain_sendSignedParcel
-Description: `TBA`
+Description: Sends SignedParcel to CodeChain's network.
 
 Params: `TBA`
 
-Return Type: `TBA`
+Return Type: `string`
 
 Example: `TBA`
 
 ## chain_getParcel
-Description: `TBA`
+Description: Gets SignedParcel of given hash. Else returns null.
 
 Params: `TBA`
 
@@ -163,7 +163,7 @@ Return Type: `TBA`
 Example: `TBA`
 
 ## chain_getAssetScheme
-Description: `TBA`
+Description: Gets asset scheme of given hash of AssetMintTransaction.
 
 Params: `TBA`
 
@@ -172,7 +172,7 @@ Return Type: `TBA`
 Example: `TBA`
 
 ## chain_getAsset
-Description: `TBA`
+Description: Gets asset of given transaction hash and index.
 
 Params: `TBA`
 
@@ -181,19 +181,19 @@ Return Type: `TBA`
 Example: `TBA`
 
 ## chain_getNonce
-Description: `TBA`
+Description: Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the most recent block.
 
 Params: `TBA`
 
-Return Type: `TBA`
+Return Type: `string`
 
 Example: `TBA`
 
 ## chain_getBalance
-Description: `TBA`
+Description: Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the most recent block.
 
 Params: `TBA`
 
-Return Type: `TBA`
+Return Type: `string`
 
 Example: `TBA`
