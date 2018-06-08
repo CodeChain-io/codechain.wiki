@@ -17,16 +17,15 @@ In the current version, it's only supported through HTTP.
 ***
  * [chain_getBlockNumber](#chain_getblocknumber)
  * [chain_getBlockHash](#chain_getblockhash)
- * chain_getBlockByHash
- * (Not implemented) chain_getBlockByNumber
- * chain_sendSignedParcel
- * chain_getParcel
- * chain_getParcelInvoices
- * chain_getTransactionInvoice
- * chain_getAssetScheme
- * chain_getAsset
- * chain_getNonce
- * chain_getBalance
+ * [chain_getBlockByHash](#chain_getblockbyhash)
+ * [chain_sendSignedParcel](#chain_sendsignedparcel)
+ * [chain_getParcel](#chain_getparcel)
+ * [chain_getParcelInvoices](#chain_parcelinvoices)
+ * [chain_getTransactionInvoice](#chain_get_transactioninvoice)
+ * [chain_getAssetScheme](#chain_getassetscheme)
+ * [chain_getAsset](#chain_getasset)
+ * [chain_getNonce](#chain_getnonce)
+ * [chain_getBalance](#chain_getbalance)
 ***
  * (Not implemented) net_peerCount
  * (Not implemented) net_id
