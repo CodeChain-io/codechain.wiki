@@ -24,6 +24,7 @@ In the current version, it's only supported through HTTP.
  * [chain_getAsset](#chain_getasset)
  * [chain_getNonce](#chain_getnonce)
  * [chain_getBalance](#chain_getbalance)
+ * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
  * (Not implemented) net_peerCount
@@ -338,10 +339,10 @@ Response Example
 ```
 
 ## chain_getNonce
-Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the most recent block.
+Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the latest block.
 
 Params:
- 1. address: `hash`
+ 1. address: `string`
  2. block number: `number` or `null`
 
 Return Type: `string`
@@ -360,10 +361,10 @@ Response Example
 ```
 
 ## chain_getBalance
-Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the most recent block.
+Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the latest block.
 
 Params:
- 1. address: `hash`
+ 1. address: `string`
  2. block number: `number` or `null`
 
 Return Type: `string`
@@ -379,6 +380,28 @@ Request Example
 Response Example
 ```
 {"jsonrpc":"2.0","result":"0xe8d4a50dd0","id":null}
+```
+
+## chain_getRegularKey
+Gets the regular key of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns the regular key in the latest block.
+
+Params:
+ 1. address: `string`
+ 2. block number: `number` or `null`
+
+Return Type: `string` - 512-bit public key
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getRegularKey", "params": ["0xa6594b7196808d161b6fb137e781abbc251385d9", null], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":"0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","id":null}
 ```
 
 ## chain_getPendingParcels
