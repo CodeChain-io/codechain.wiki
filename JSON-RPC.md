@@ -220,20 +220,61 @@ Response Example
 ## chain_getAssetScheme
 Description: Gets asset scheme of given hash of AssetMintTransaction.
 
-Params: `TBA`
+Params:
+ 1. transaction hash - `string`
 
-Return Type: `TBA`
+Return Type: `asset scheme object`
+ - amount: `number`
+ - metadata: `string`
+ - registrar: `string` or `null`
 
-Example: `TBA`
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getAssetScheme", "params": ["0x24df02abcd4e984e90253dc344e89b8431bbb319c66643bfef566dfdf46ec6bc"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":{
+  "amount":100,
+  "metadata":"",
+  "registrar":null
+},"id":null}
+```
 
 ## chain_getAsset
 Description: Gets asset of given transaction hash and index.
 
-Params: `TBA`
+Params:
+ 1. transaction hash - `string`
+ 2. index - `number`
 
-Return Type: `TBA`
+Return Type: `asset object`
+ - amount: `number`
+ - asset_type: `string`
+ - lock_script_hash: `string`
+ - parameters: Array of `string`
 
-Example: `TBA`
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getAsset", "params": ["0x24df02abcd4e984e90253dc344e89b8431bbb319c66643bfef566dfdf46ec6bc", 0], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":{
+  "amount":100,
+  "asset_type":"0x53000000000000002ec1193ecd52e2833ffc10b45bea1fda49f857e34db67c68",
+  "lock_script_hash":"0x0000000000000000000000000000000000000000000000000000000000000000",
+  "parameters":[]
+},"id":null}
+```
 
 ## chain_getNonce
 Description: Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the most recent block.
