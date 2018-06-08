@@ -42,7 +42,7 @@ In the current version, it's only supported through HTTP.
 ## chain_getBlockNumber
 Gets number of best block.
 
-Params: No parameters needed
+Params: No parameters
 
 Return Type: `number`
 
@@ -62,7 +62,8 @@ Response Example
 ## chain_getBlockHash
 Description: Gets block hash of given block number
 
-Params: `number`
+Params:
+ 1. n - `number`
 
 Return Type: `string`
 
@@ -82,22 +83,22 @@ Response Example
 ## chain_getBlockByHash
 Description: Gets block by given block hash
 
-Params: `string`
+Params:
+ 1. hash: `string`
 
-Return Type: `block object` {
-  author: `string`
-  extraData: Array of any
-  hash: `string`
-  invoicesRoot: `string`
-  number: `number`
-  parcels: Array of `parcel object`
-  parcelsRoot: `string`
-  parentHash: `string`
-  score: `number`
-  seal: Array of `string`
-  stateRoot: `string`
-  timestamp: `number`
-}
+Return Type: `block object`
+ - author: `string`
+ - extraData: Array of any
+ - hash: `string`
+ - invoicesRoot: `string`
+ - number: `number`
+ - parcels: Array of `parcel object`
+ - parcelsRoot: `string`
+ - parentHash: `string`
+ - score: `number`
+ - seal: Array of `string`
+ - stateRoot: `string`
+ - timestamp: `number`
 
 Request Example:
 ```
