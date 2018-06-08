@@ -16,7 +16,7 @@ In the current version, it's only supported through HTTP.
  * (Not implemented) syncStatus
 ***
  * [chain_getBlockNumber](#chain_getblocknumber)
- * chain_getBlockHash
+ * [chain_getBlockHash](#chain_getblockhash)
  * chain_getBlockByHash
  * (Not implemented) chain_getBlockByNumber
  * chain_sendSignedParcel
