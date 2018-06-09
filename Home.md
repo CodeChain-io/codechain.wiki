@@ -7,6 +7,7 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 * [[Script]]
 * [[CodeChain Virtual Machine]]
 * [[State Trie]]
+* [[Hash Function]]
 * [[JSON RPC]]
 
 
