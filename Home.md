@@ -13,7 +13,9 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
   * [[Network Extension Protocol]]
   * [[Node Discovery Protocol]]
 * [[Wire Protocol]]
-* [[Hash Function]]
+* Cryptography
+  * [[Hash Function]]
+  * [[Digital Signature]]
 * [[JSON RPC]]
 
 
