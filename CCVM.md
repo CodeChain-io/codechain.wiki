@@ -31,3 +31,35 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
 ### Boolean -> Byte array:
 * true is encoded as [0x01]
 * false is encoded as []
+
+# Instructions
+
+## Special instructions
+* NOP(0x00): Do nothing
+
+## Boolean computation
+* NOT(0x10): Pop one value from stack as boolean, and push negated value.
+* EQ(0x11): Pop two values from stack. Push true if two blobs were exactly equal. Push false otherwise.
+
+## Flow Control
+* JMP(0x20)
+ 1. Read next script byte(refer this value as n)
+ 1. Skip n - 1 instructions
+
+## Stack manipulation
+* PUSH(0x30): Read next script byte, and push single element array containing that value to stack.
+* POP(0x31): Pop one item from stack.
+* PUSHB(0x32)
+ 1. Read next script byte(refer this value as n)
+ 1. Read next n script bytes from script
+ 1. Push values from 2. as array to stack
+* DUP(0x33): Push copy of topmost value in stack.
+* SWAP(0x34): Swap topmost two values in stack.
+
+## Cryptography
+* BLAKE256(0x80): Pop one value from stack, and push blake-256 hash of it. Blake-256 here refers to blake2b with 32 byte output.
+
+* CHKSIG(0x81)
+ 1. Pop two values, first one as signature, second one as public key
+ 1. Verify signature with (full transaction message excluding script parameter) as message
+ 1. Push true on success, false otherwise.
