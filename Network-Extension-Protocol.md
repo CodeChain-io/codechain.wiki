@@ -4,19 +4,6 @@ All p2p communications, including block propagation or consensus which are indis
 * [[Operate Extension]]
 * [[Key Share Extension]]
 
-# Key Share
-
-```
-Name := “key-share”
-Version := 0
-Encrypt := mandatory
-Indispensable := false
-Privileged := true
-Message
--> KeyShare(request_ip, request_port, target_ip, target_port, secret)
-<- Shared
-```
-
 # Discovery
 
 ## Kademlia
