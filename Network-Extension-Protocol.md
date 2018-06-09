@@ -3,27 +3,9 @@ All p2p communications, including block propagation or consensus which are indis
 * [[System Extension]]
 * [[Operate Extension]]
 * [[Key Share Extension]]
+* Discovery
+  * [[Kademlia Extension]]
 
-# Discovery
-
-## Kademlia
-
-```
-Name := “kademlia-discovery”
-Version := 0
-Encrypt := optional
-Message
--> FindNode(id, sender, target, limit)
-<- Nodes(id, Contacts)
-
-id:= u64
-sender := NodeId
-target := NodeId
-limit := u64
-Contacts := Contact
-	| Contact . Contacts
-Contact := NodeId . SocketAddr
-```
 
 # Block Synchronization
 
