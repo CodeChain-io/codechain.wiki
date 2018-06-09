@@ -1,16 +1,8 @@
 All p2p communications, including block propagation or consensus which are indispensable in a blockchain, are implemented in the extension.
 
-# System
-
-```
-Name := “system”
-Version := 0
-Encrypt := optional
-Indispensable := true
-Privileged := true
-Message
-	-> AddBlackList(admin’s-signature)
-```
+* [[System Extension]]
+* [[Operate Extension]]
+* [[Key Share Extension]]
 
 # Operate
 
