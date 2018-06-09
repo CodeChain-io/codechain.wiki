@@ -18,29 +18,34 @@ Message :=
 
 ### Status
 
+```
+Status(total_score, best_hash, genesis_hash)
+```
+
 Send current chain status to peer.
 
 * Identifier: 0x01
 * Restriction: None
 
-```
-Status(total_score, best_hash, genesis_hash)
-```
-
 ## Request messages
 
 ### GetHeaders
+
+```
+GetHeaders(start_number, max_count)
+```
 
 Request at most `max_count` headers, starting from `start_number`.
 
 * Identifier: 0x02
 * Restriction: None
 
-```
-GetHeaders(start_number, max_count)
-```
 
 ### GetBodies
+
+```
+GetBodies(hash_0, …)
+```
 
 Request corresponding bodies for each hash.
 
@@ -48,22 +53,24 @@ Request corresponding bodies for each hash.
 * Restriction:
   * MUST include at least one item
 
-```
-GetBodies(hash_0, …)
-```
 
 ### GetStateHead
+
+```
+GetStateHead(block_hash)
+```
 
 Request corresponding state head for block of `block_hash`.
 
 * Identifier: 0x06
 * Restriction: Block number of requested block MUST be multiple of 214.
 
-```
-GetStateHead(block_hash)
-```
 
 ### GetStateChunk
+
+```
+GetStateChunk(block_hash, tree_root)
+```
 
 Request entire subtree starting from `tree_root`.
 
@@ -73,13 +80,14 @@ Request entire subtree starting from `tree_root`.
   * `tree_root` MUST be included in requested block’s state trie.
   * Depth of `tree_root` inside state trie MUST be equal to 2. (Depth of state root is 0)
 
-```
-GetStateChunk(block_hash, tree_root)
-```
 
 ## Response messages
 
 ### Headers
+
+```
+Headers(header_0, …)
+```
 
 Response to `GetHeaders` message. This response MAY contain less number of content than requested if sender has no corresponding items.
 
@@ -89,11 +97,12 @@ Response to `GetHeaders` message. This response MAY contain less number of conte
   * Headers included in message MUST be continuous. I.e. All parent of headers except MUST exist in message except first one.
   * Lowest block number in the list MUST be equal to `start_number` in request.
 
-```
-Headers(header_0, …)
-```
 
 ### Bodies
+
+```
+Bodies(body_0, …)
+```
 
 Response to `GetBodies` message.
 
@@ -103,11 +112,12 @@ Response to `GetBodies` message.
   * If sender doesn’t have body for requested hash, corresponding body value MUST be [], not omitted.
   * If received body is zero-length array, it means either body value is [], or sender doesn’t have body for requested hash
 
-```
-Bodies(body_0, …)
-```
 
 ### StateHead
+
+```
+StateHead(compressed((key_0, value_0), …) | [])
+```
 
 Response to `GetStateHead` message. Key and value included in this messages are raw value stored in state trie. Snappy algorithm is used for compression of content.
 
@@ -117,11 +127,12 @@ Response to `GetStateHead` message. Key and value included in this messages are 
   * For all nodes with depth of less than 2 included in this message, all of its child MUST also be included.
   * Content MUST be empty array if sender didn’t have requested data
 
-```
-StateHead(compressed((key_0, value_0), …) | [])
-```
 
 ### StateChunk
+```
+StateChunk(compressed((key_0, value_0), …) | [])
+```
+
 Response to `GetStateChunk` message. Details of message is same as `StateHead` message.
 
 * Identifier: 0x09
@@ -129,7 +140,3 @@ Response to `GetStateChunk` message. Details of message is same as `StateHead` m
   * Node corresponding to tree_root in request MUST be included
   * Every nodes included in message MUST have all of its child in same message.
   * Content MUST be empty array if sender didn’t have requested data
-
-```
-StateChunk(compressed((key_0, value_0), …) | [])
-```
