@@ -8,7 +8,7 @@ Script is encoded as byte string, and each byte of this string is referred as sc
 
 # CCVM (CodeChain Virtual Machine)
 
-Script language in CodeChain uses [[CCVM]] as underlying execution environment. 
+Script language in CodeChain uses [[CodeChain Virtual Machine]] as underlying execution environment. 
 
 # Script execution
 
