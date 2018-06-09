@@ -1,4 +1,4 @@
-CCVM is stack machine with limited memory size, and can save arbitrary length byte array as item.
+CodeChain Virtual Machine (CCVM) is stack machine with limited memory size, and can save arbitrary length byte array as item.
 
 # Machine specification
 * All stack items are byte array of arbitrary length
