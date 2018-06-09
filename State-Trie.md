@@ -15,6 +15,7 @@ struct Account {
 ```rust
 struct AssetScheme {
     metadata: String,
+    amount: u64,
     registrar: Option<Address>,
 }
 ```
