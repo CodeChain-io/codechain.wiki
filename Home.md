@@ -3,6 +3,7 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 
 # Specification
 * [[CodeChain Coin]]
+* [[Consensus]]
 * [[Script]]
 * [[CodeChain Virtual Machine]]
 * [[State Trie]]
