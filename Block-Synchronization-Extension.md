@@ -18,7 +18,7 @@ Message :=
 
 ### Status
 
-Send current chain status to peer
+Send current chain status to peer.
 
 * Identifier: 0x01
 * Restriction: None
@@ -42,7 +42,7 @@ GetHeaders(start_number, max_count)
 
 ### GetBodies
 
-Request corresponding bodies for each hashes.
+Request corresponding bodies for each hash.
 
 * Identifier: 0x04
 * Restriction:
@@ -65,7 +65,7 @@ GetStateHead(block_hash)
 
 ### GetStateChunk
 
-Request entire subtree starting from tree_root.
+Request entire subtree starting from `tree_root`.
 
 * Identifier: 0x08
 * Restriction:
