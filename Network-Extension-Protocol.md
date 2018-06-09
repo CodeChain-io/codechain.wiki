@@ -4,20 +4,6 @@ All p2p communications, including block propagation or consensus which are indis
 * [[Operate Extension]]
 * [[Key Share Extension]]
 
-# Operate
-
-```
-Name := “operate”
-Version := 0
-Encrypt := optional
-Indispensable := true
-Message
-	-> Ping
-	<- Pong
-	-> AskAvailableExtensions
-	<- Extension([extension-name . extension-version]*)
-```
-
 # Key Share
 
 ```
