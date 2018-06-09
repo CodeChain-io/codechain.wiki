@@ -6,7 +6,7 @@
 
 # Messages
 
-## AddBlackList
+## AddBlackList (->)
 
 ```
 AddBlackList(admin’s-signature)
