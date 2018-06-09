@@ -170,7 +170,7 @@ Every nodes included in message MUST have all of its child in same message.
 Content MUST be empty array if sender didn’t have requested data
 ```
 
-## Transaction propagation
+# Transaction propagation
 
 ```
 Name := “transaction-propagation”
