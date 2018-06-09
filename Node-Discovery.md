@@ -1,4 +1,4 @@
-Though the node discovery is an indispensable part of a p2p network, node discovery protocol is not the part of a CodeChain base protocol. Instead of defining it as a base protocol, CodeChain defines it as an extension to make it replace and update easily. This kind of extension is called discovery protocol.
+Though the node discovery is an indispensable part of a p2p network, node discovery protocol is not the part of a CodeChain base protocol. Instead of defining it as a base protocol, CodeChain defines it as an extension to make it easily replaceable. This kind of extension is called **discovery protocol**.
 
 It is also possible to run without node discovery protocol. In this case, the server only tries to connect to fixed servers.
 
@@ -8,7 +8,7 @@ Kademlia-discovery is one of the discovery protocol which CodeChain provides. Th
 
 ## Node Identification
 
-Kademlia-discovery protocol uses 256-bits to distinguish node. This 256-bits identification is called NodeId. There is no limitation on NodeId. But a CodeChain uses the hash of BLAKE2b with a random source to make them uniformly distributed.
+Kademlia-discovery protocol uses 256-bits to distinguish node. This 256-bits identification is called `NodeId`. There is no limitation on NodeId. But a CodeChain uses the hash of BLAKE2b with a random source to make them uniformly distributed.
 
 ## Xor Distance
 
