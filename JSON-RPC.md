@@ -54,7 +54,7 @@ Response Example
 ```
 
 ## chain_getBlockNumber
-Gets number of best block.
+Gets number of the best block.
 
 Params: No parameters
 
@@ -74,12 +74,12 @@ Response Example
 ```
 
 ## chain_getBlockHash
-Gets block hash of given block number
+Gets the hash of the block with given number.
 
 Params:
  1. n - `number`
 
-Return Type: `string`
+Return Type: `null` or `string`
 
 Request Example:
 ```
@@ -95,12 +95,12 @@ Response Example
 ```
 
 ## chain_getBlockByHash
-Gets block by given block hash
+/// Gets block with given hash.
 
 Params:
  1. hash: `string`
 
-Return Type: `block object`
+Return Type: `null` or `block object`
  - author: `string`
  - extraData: Array of any
  - hash: `string`
@@ -160,7 +160,7 @@ Response Example
 ```
 
 ## chain_sendSignedParcel
-Sends SignedParcel to CodeChain's network.
+Sends signed parcel, returning its hash.
 
 Params: 
  1. bytes: `string` - RLP encoded hex string of SignedParcel
@@ -181,12 +181,12 @@ Response Example
 ```
 
 ## chain_getParcel
-Gets SignedParcel of given hash. Else returns null.
+Gets parcel with given hash.
 
 Params:
  1. parcel hash - `string`
 
-Return Type: `parcel object`
+Return Type: `null` or `parcel object`
  - blockHash: `string`
  - blockNumber: `number`
  - fee: `string`
@@ -232,12 +232,12 @@ Response Example
 ```
 
 ## chain_getParcelInvoices
-Gets invoices of a parcel of given hash
+Gets parcel invoices with given hash.
 
 Params:
  1. parcel hash - `string`
 
-Return Type: Array of `invoice object`
+Return Type: `null` or Array of `invoice object`
 
 Request Example
 ```
@@ -253,7 +253,7 @@ Response Example
 ```
 
 ## chain_getTransactionInvoice
-Gets an invoice of a transaction of given hash
+Gets transaction invoice with given hash
 
 Params:
  1. transaction hash - `string`
@@ -275,12 +275,12 @@ Response Example
 ```
 
 ## chain_getAssetScheme
-Gets asset scheme of given hash of AssetMintTransaction.
+Gets asset scheme with given asset type.
 
 Params:
- 1. transaction hash - `string`
+ 1. transaction hash of AssetMintTransaction - `string`
 
-Return Type: `asset scheme object`
+Return Type: `null` or `asset scheme object`
  - amount: `number`
  - metadata: `string`
  - registrar: `string` or `null`
@@ -303,13 +303,13 @@ Response Example
 ```
 
 ## chain_getAsset
-Gets asset of given transaction hash and index.
+Gets asset with given asset type.
 
 Params:
- 1. transaction hash - `string`
+ 1. transaction hash of AssetMintTransaction or AssetTransferTransaction - `string`
  2. index - `number`
 
-Return Type: `asset object`
+Return Type: `null` or `asset object`
  - amount: `number`
  - asset_type: `string`
  - lock_script_hash: `string`
@@ -334,7 +334,7 @@ Response Example
 ```
 
 ## chain_getNonce
-Gets nonce of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns nonce recorded in the latest block.
+Gets nonce of an account of given address, at state of given blockNumber.
 
 Params:
  1. address: `string`
@@ -356,7 +356,7 @@ Response Example
 ```
 
 ## chain_getBalance
-Gets balance of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns balance recorded in the latest block.
+Gets balance of an account of given address, at state of given blockNumber.
 
 Params:
  1. address: `string`
@@ -378,7 +378,7 @@ Response Example
 ```
 
 ## chain_getRegularKey
-Gets the regular key of an account of given address, recorded in the block of given blockNumber. If blockNumber is not given, then returns the regular key in the latest block.
+Gets the regular key of an account of given address, at state of given blockNumber.
 
 Params:
  1. address: `string`
@@ -400,7 +400,7 @@ Response Example
 ```
 
 ## chain_getPendingParcels
-Gets pending parcels including the parcels in parcel queue and unconfirmed blocks
+Gets parcels in the current parcel queue.
 
 Params: No parameters
 
