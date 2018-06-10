@@ -445,7 +445,7 @@ Params:
  1. offset: `number`
  2. limit: `number`
 
-Return Type: Array of `string` of length _limit_
+Return Type: Array of `string` with maximum length _limit_
 
 Request Example
 ```
