@@ -95,7 +95,7 @@ Response Example
 ```
 
 ## chain_getBlockByHash
-/// Gets block with given hash.
+Gets block with given hash.
 
 Params:
  1. hash: `string`
