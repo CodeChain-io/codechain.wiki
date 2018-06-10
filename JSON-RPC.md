@@ -27,8 +27,8 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
- * devel_getStateTrieKeys
- * devel_getStateTrieValue
+ * [devel_getStateTrieKeys](#devel_getstatetriekeys)
+ * [devel_getStateTrieValue](#devel_getstatetrievalue)
 
 
 # Specification
@@ -436,4 +436,47 @@ Response Example
   }],
   "v":0
 }],"id":null}
+```
+
+## devel_getStateTrieKeys
+Gets keys of the state trie with given offset and limit.
+
+Params:
+ 1. offset: `number`
+ 2. limit: `number`
+
+Return Type: `string`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "devel_getStateTrieKeys", "params": [0, 1], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":["0x00acf5cba5c53e11f1512b8b480521cb546e7a17a96235a9282f6253b90de043"],"id":null}
+```
+
+## devel_getStateTrieValue
+Gets the value of the state trie with given key.
+
+Params: 
+ 1. key: `string`
+
+Return Type: Array of `string` - each string is RLP encoded
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "devel_getStateTrieValue", "params": ["0x00acf5cba5c53e11f1512b8b480521cb546e7a17a96235a9282f6253b90de043"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":["0x20d560025f3a1c6675cb32384355ae05b224a3473ae17d3d15b6aa164af7d717","0xf84541a053000000000000002ab33f741ba153ff1ffdf1107845828637c864d5360e4932a00000000000000000000000000000000000000000000000000000000000000000c06f"],"id":null}
 ```
