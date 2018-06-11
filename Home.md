@@ -20,5 +20,5 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
   * [[Digital Signature]]
 * [[JSON RPC]]
 
-#Contributing
+# Contributing
 * [[Unit Tests]]
