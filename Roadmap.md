@@ -1,7 +1,7 @@
 # M1
 * Sharding wave 2 ([#156](../../issues/156))
 * Cuckoo-based PoW
-* Snapshot sync
+* Snapshot sync ([#144](../../issues/144))
 * Block explorer MVP
 * Reference gateway implementation
 
