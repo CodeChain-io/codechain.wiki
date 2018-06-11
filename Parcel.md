@@ -1,10 +1,10 @@
 # Parcel
 
-A parcel is a group of transactions. Only the platform account can generate a parcel. The generator of parcel pays the fee of transactions.
+A parcel is a group of transactions. Only a platform account can generate a parcel. The parcel generator pays the transaction fees.
 
-The nonce must be same with sender’s account nonce. The account nonce will be increased by 1 after parcel is included to the block. The amount fee is taken from the sender account’s balance. Parcel will not be included if nonce of the account doesn’t match or balance of the account is less then fee.
+The nonce must be identical with the sender’s account nonce. The account nonce will be increased by 1 after a parcel is added to the block. The amount fee is deducted from the sender account’s balance. A parcel will not be included if the nonce of the account doesn’t match or the balance of the account is less than the fee.
 
-A parcel is expired when its expiration time is before the most-recently validated block. It can’t be included in the block when its lock time is after block’s timestamp.
+A parcel expires if a block is validated after the parcel's set expiration time. In addition, parcels can also have lock times. A block's current timestamp must be later than the parcel's lock time for the parcel to be included in the block.
 
 ```rust
 struct Parcel {
