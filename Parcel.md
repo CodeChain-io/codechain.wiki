@@ -28,7 +28,7 @@ enum Action {
 
 ## Payment
 
-`Payment` transaction sends amount of CCC to the address.
+`Payment` transaction sends `value` amount of CCC to the address.
 
 ```rust
 Payment {
@@ -40,7 +40,7 @@ Payment {
 
 ## SetRegularKey
 
-`SetRegularKey` transaction sets regular key of the parcel sender. It overwrites existing one if the key already exists.
+`SetRegularKey` transaction sets the regular key of the parcel sender. It overwrites the existing one if a key already exists.
 
 ```rust
 SetRegularKey {
