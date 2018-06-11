@@ -1,6 +1,6 @@
 # Parcel
 
-The parcel is a group of transactions. Only the platform account can generate a parcel. The generator of parcel pays the fee of transactions.
+A parcel is a group of transactions. Only the platform account can generate a parcel. The generator of parcel pays the fee of transactions.
 
 The nonce must be same with sender’s account nonce. The account nonce will be increased by 1 after parcel is included to the block. The amount fee is taken from the sender account’s balance. Parcel will not be included if nonce of the account doesn’t match or balance of the account is less then fee.
 
