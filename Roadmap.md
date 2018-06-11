@@ -5,7 +5,7 @@
 * Block explorer MVP
 * Reference gateway implementation
 
-# M2
+# M2 (TestNet)
 * Sharding wave 3
 * Hot-stuff consensus algorithm
 * Add cryptographic functions to CCVM
