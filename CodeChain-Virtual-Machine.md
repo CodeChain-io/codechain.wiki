@@ -61,5 +61,5 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
 
 * CHKSIG(0x81)
  1. Pop two values, first one as signature, second one as public key
- 1. Verify signature via (full transaction message excluding script parameter) message
+ 1. Verify signature via full transaction message, excluding script parameter
  1. Push true on success, false otherwise.
