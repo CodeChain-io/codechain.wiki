@@ -4,13 +4,13 @@ Session Initiation protocol works on UDP (User Datagram Protocol) to make a reci
 
 Messages of Session Initiation protocol have `seq` field. The initiator must assign a unique number to `seq`, and the recipient repeats the request `seq` in response. The `seq` must be increased monotonically when messages are sent between the same initiator and recipient.
 
-An initiator must not resend the message immediately without waiting for response timeout. It is possible that network is congested or the recipient is busy processing other messages. In both cases, resending the message will end up making the situation worse.
+An initiator must not resend the message immediately while waiting for a response timeout. It is possible that the network is congested or the recipient is busy processing other messages. In both cases, resending the message will end up making the situation worse.
 
-A node should remove information if the request fails several times. The node might have been dead or changed the address.
+A node should remove information if the request fails several times. The node might be dead or its address might have changed.
 
-`Deny` messages must not disclose the internal states of the node. The denied reason must be general and abstract to avoid leaking security sensitive information.
+`Deny` messages must not disclose the internal states of the node. The denied reason must be general and abstract to avoid leaking sensitive information related to security.
 
-ECDH messages generate a shared-secret between arbitrary nodes. Both initiator and recipient must generate a random key pair using secp256k1. Due to the limitation of ECDH, it is still vulnerable to man-in-the-middle-attack.
+ECDH messages generate a shared-secret between arbitrary nodes. Both initiator and recipient must generate a random key pair using secp256k1. Due to the limitation of ECDH, it is still vulnerable to a man-in-the-middle-attack.
 
 `Trent` messages are used to generate a shared-secret between an arbitrary node and a registered node. Registered nodes are nodes who have registered their public keys on the blockchain.
 
