@@ -1,12 +1,12 @@
 # M1
-* Sharding wave 2
+* Sharding wave 2 ([#156](../../issues/156))
 * Cuckoo-based PoW
 * Snapshot sync
 * Block explorer MVP
 * Reference gateway implementation
 
 # M2 (TestNet)
-* Sharding wave 3
+* Sharding wave 3 ([#157](../../issues/157))
 * Hot-stuff consensus algorithm
 * Add cryptographic functions to CCVM
 * Standard script
