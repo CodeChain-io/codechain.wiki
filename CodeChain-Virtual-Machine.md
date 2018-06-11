@@ -1,11 +1,11 @@
-CodeChain Virtual Machine (CCVM) is stack machine with limited memory size, and can save arbitrary length byte array as item.
+CodeChain Virtual Machine (CCVM) is a stack machine with limited memory size, and can save an arbitrary length byte array as an item.
 
 # Machine specification
-* All stack items are byte array of arbitrary length
+* All stack items are byte arrays of arbitrary length
 * Maximum stack depth is 1024
 * Maximum memory occupation of stack is 1KB
-* If memory grows to be larger than 1KB, machine must fail immediately
-* If script tries to pop when stack is empty, machine must fail immediately
+* If memory grows to be larger than 1KB, the machine must fail immediately
+* If script tries to pop when stack is empty, the machine must fail immediately
 
 # Type Conversion
 Although CCVM itself doesn’t have any type notations, some instructions treat stack items as specific type (e.g. Integer, boolean). Following rules are applied when instruction tries to convert byte array to desired types.
@@ -61,5 +61,5 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
 
 * CHKSIG(0x81)
  1. Pop two values, first one as signature, second one as public key
- 1. Verify signature with (full transaction message excluding script parameter) as message
+ 1. Verify signature via (full transaction message excluding script parameter) message
  1. Push true on success, false otherwise.
