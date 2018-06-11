@@ -1,4 +1,4 @@
-Though the node discovery is an indispensable part of a p2p network, the node discovery protocol is not a part of the CodeChain base protocol. Instead of defining it as a base protocol, CodeChain defines it as an extension to make it easily replaceable. This kind of extension is called **discovery protocol**.
+Although the node discovery is an indispensable part of a p2p network, the node discovery protocol is not a part of the CodeChain base protocol. Instead of defining it as a base protocol, CodeChain defines it as an extension to make it easily replaceable. This kind of extension is called **discovery protocol**.
 
 It is also possible to run without node discovery protocol. In this case, the server only tries to connect to fixed servers.
 
