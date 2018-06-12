@@ -8,7 +8,7 @@ Kademlia-discovery is one of the discovery protocols that CodeChain provides. Th
 
 ## Node Identification
 
-Kademlia-discovery protocol uses 256-bits to distinguish node. This 256-bits identification is called `NodeId`. There is no limitation on NodeId. But a CodeChain uses the hash of BLAKE2b with a random source to make them uniformly distributed.
+Kademlia-discovery protocol uses 256-bits to distinguish node. This 256-bits identification is called `NodeId`. CodeChain uses the BLAKE2b hash of IP address to make them uniformly distributed and prevent [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack).
 
 ## Xor Distance
 
