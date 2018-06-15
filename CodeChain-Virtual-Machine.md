@@ -55,11 +55,19 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
  1. Push values from 2. as array to stack
 * DUP(0x33): Push copy of topmost value in stack.
 * SWAP(0x34): Swap topmost two values in stack.
+* COPY(0x35):
+ 1. Read next script byte(refer this value as n)
+ 1. Duplicate nth stack item (stack top is 0th value) to stack top.
+* DROP(0x36):
+ 1. Read next script byte(refer this value as n)
+ 1. Remove nth stack item (stack top is 0th value).
 
 ## Cryptography
-* BLAKE256(0x80): Pop one value from stack, and push blake-256 hash of it. Blake-256 here refers to blake2b with 32 byte output.
-
-* CHKSIG(0x81)
+* CHKSIG(0x80)
  1. Pop two values, first one as signature, second one as public key
  1. Verify signature via full transaction message, excluding script parameter
  1. Push true on success, false otherwise.
+* BLAKE256(0x90): Pop one value from stack, and push blake-256 hash of it. Blake-256 here refers to blake2b with 32 byte output.
+* SHA256(0x91): Pop one value from stack, and push sha-256 hash of it.
+* RIPEMD160(0x92): Pop one value from stack, and push ripemd160 hash of it.
+
