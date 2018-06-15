@@ -52,16 +52,17 @@ SetRegularKey {
 ## AssetMint
 
 ```rust
-struct AssetMintOutput {
-    lock_script_hash: H256,
-    parameters: Vec<Bytes>,
-    amount: u64,
-}
 AssetMint {
     metadata: String,
     registrar: Option<Address>,
     nonce: u32,
     output: AssetMintOutput
+}
+
+struct AssetMintOutput {
+    lock_script_hash: H256,
+    parameters: Vec<Bytes>,
+    amount: u64,
 }
 ```
 
