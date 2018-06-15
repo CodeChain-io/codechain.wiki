@@ -12,15 +12,15 @@ struct Parcel {
     expiration_time: Option<Timestamp>,
     nonce: U256,
     fee: U256,
-    transaction: Transaction,
+    transactions: Vec<Transaction>,
     network_id: u64,
 }
 
-enum Action {
+enum Transaction {
     Payment { …, },
     SetRegularKey { …, },
-    AssetTransfer { …, },
     AssetMint { …, },
+    AssetTransfer { …, },
 }
 ```
 
