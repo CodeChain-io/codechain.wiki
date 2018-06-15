@@ -73,22 +73,21 @@ AssetTransfer {
 }
 
 struct AssetTransferInput {
-    prev_out: AssetTransactionOutput,
+    prev_out: AssetOutPoint,
     lock_script: Script,
     unlock_script: Script,
 }
-struct AssetTransactionOutput {
+struct AssetOutPoint {
     transaction_hash: H256,
     index: usize,
     asset_type: H256,
-    amount: U64,
+    amount: u64,
 }
 struct AssetTransferOutput {
-    script_hash: H256,
+    lock_script_hash: H256,
     parameters: Vec<Bytes>,
     asset_type: H256,
     amount: u64,
-    nonce: u32,
 }
 ```
 
