@@ -5,6 +5,7 @@ CodeChain Virtual Machine (CCVM) is a stack machine with limited memory size, an
 * Maximum stack depth is 1024
 * Maximum memory occupation of stack is 1KB
 * If memory grows to be larger than 1KB, the machine must fail immediately
+* If script tries to push when stack has 1024 items, the machine must fail immediately
 * If script tries to pop when stack is empty, the machine must fail immediately
 
 # Type Conversion
