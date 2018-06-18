@@ -46,6 +46,14 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
 * JMP(0x20)
  1. Read next script byte(refer this value as n)
  1. Skip n - 1 instructions
+* JNZ(0x21)
+ 1. Read next script byte(refer this value as n)
+ 1. Pop one value from stack as boolean.
+ 1. If popped value is true, skip n instructions. If value was false, go to next instruction.
+* JZ(0x22)
+ 1. Read next script byte(refer this value as n)
+ 1. Pop one value from stack as boolean.
+ 1. If popped value is false, skip n instructions. If value was true, go to next instruction.
 
 ## Stack manipulation
 * PUSH(0x30): Read next script byte, and push single element array containing that value to stack.
