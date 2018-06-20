@@ -15,6 +15,7 @@ Although CCVM itself doesn’t have any type notations, some instructions treat 
 
 ### Byte array -> Integer:
 
+* Byte array MUST fit in 8 bytes.
 * Byte array is decoded with little-endian byte ordering.
 * All items are decoded as unsigned integer.
 * Empty array is decoded as 0 in integer.
