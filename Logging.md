@@ -14,10 +14,11 @@ The error level represents the event something can be dangerous, but it can stil
 
 The warn level represents the event that is potentially dangerous.
 
-The info level represents the event that is not dangerous but it's useful to know for users.
+The info level represents the event that is not dangerous, but it's useful to know for users.
 
 The debug level represents the event that is useful for developers not for users.
 
 ## codechain-logger
 ### macros
-CodeChain has the macro for designated log targets.
+CodeChain has the macro for designated log targets, `cerror`, `cwarn`, `cinfo`, `cdebug` and `ctrace`.
+These macros are designed for the designated targets. The targets are described in [log_target](https://github.com/CodeChain-io/codechain/blob/master/util/logger/src/macros.rs)
