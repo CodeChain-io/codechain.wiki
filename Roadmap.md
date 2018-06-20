@@ -7,6 +7,7 @@
 
 # M2 (TestNet)
 * Sharding wave 3 ([#157](../issues/157))
+* Sharding wave 4 ([#222](../issues/222))
 * Hot-stuff consensus algorithm
 * Add cryptographic functions to CCVM
 * Standard script
