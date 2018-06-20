@@ -27,8 +27,8 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
 ## Boolean
 
 ### Byte array -> Boolean:
-* true if it is decoded as non-zero value in integer
-* false if it is decoded as zero in integer
+* false if byte array is empty, or all elements of array is zero
+* true otherwise
 
 ### Boolean -> Byte array:
 * true is encoded as [0x01]
