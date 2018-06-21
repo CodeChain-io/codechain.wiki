@@ -38,6 +38,7 @@ Leading zeros must be truncated. Note that it is allowed to decode value with le
 
 ## Special instructions
 * NOP(0x00): Do nothing
+* BURN(0x01): Stop script execution, and return `BURN` as result.
 
 ## Boolean computation
 * NOT(0x10): Pop one value from stack as boolean, and push negated value.
