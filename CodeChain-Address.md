@@ -16,7 +16,7 @@ Address formats are not a core part.
 
 HRP: `ccc` for Mainnet, `tcc` for Testnet.
 
-Data Part: `Version` (1 byte) . `Body`
+Data Part: `Version` . `Body`
 
 ### Version 0 (0x00)
 
