@@ -14,9 +14,9 @@ Address formats are not a core part.
 
 ## 1. Platform Account Address Format
 
-HRP: `ccc` for Mainnet, `tcc` for Testnet.
+HRP: `"ccc"` for Mainnet, `"tcc"` for Testnet.
 
-Data Part: `Version` . `Body`
+Data Part: `version` . `body`
 
 ### Version 0 (0x00)
 
@@ -26,7 +26,7 @@ Account ID is a result of ripemd160 of blake256 of a public key(64 bytes uncompr
 
 ## 2. Asset Transfer Address Format
 
-HRP: `cca` for Mainnet, `tca` for Testnet.
+HRP: `"cca"` for Mainnet, `"tca"` for Testnet.
 
 Data: `version` . `body` 
 
