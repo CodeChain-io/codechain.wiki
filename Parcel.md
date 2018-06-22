@@ -1,6 +1,6 @@
 # Parcel
 
-A parcel is a group of transactions. Only a platform account can generate a parcel. The parcel generator pays the transaction fees.
+A parcel is a group of transactions or a transaction about platform account. Only a platform account can generate a parcel. The parcel generator pays the transaction fees.
 
 The nonce must be identical with the sender’s account nonce. The account nonce will be increased by 1 after a parcel is added to the block. The amount fee is deducted from the sender account’s balance. A parcel will not be included if the nonce of the account doesn’t match or the balance of the account is less than the fee.
 
@@ -12,27 +12,33 @@ struct Parcel {
     expiration_time: Option<Timestamp>,
     nonce: U256,
     fee: U256,
-    transactions: Vec<Transaction>,
     network_id: u64,
+    action: Action,
 }
 
-enum Transaction {
-    Payment { …, },
-    SetRegularKey { …, },
-    AssetMint { …, },
-    AssetTransfer { …, },
+enum Action {
+    ChangeShardState { ..., },
+    Payment { ..., },
+    SetRegularKey { ..., },
 }
 ```
 
-# Transaction
+## ChangeShardState
+
+Execute `transactions`.
+
+```rust
+ChangeShardState {
+    transactions: Vec<Transaction>
+}
+```
 
 ## Payment
 
-`Payment` transaction sends `value` amount of CCC to the address.
+`Payment` parcel sends `value` amount of CCC to the `receiver`.
 
 ```rust
 Payment {
-    sender: Address,
     receiver: Address,
     value: U256,
 }
@@ -40,12 +46,20 @@ Payment {
 
 ## SetRegularKey
 
-`SetRegularKey` transaction sets the regular key of the parcel sender. It overwrites the existing one if a key already exists.
+`SetRegularKey` parcel sets the regular `key` of the parcel sender. It overwrites the existing one if a key already exists.
 
 ```rust
 SetRegularKey {
-    address: Address,
     key: Public,
+}
+```
+
+# Transaction
+
+```rust
+enum Transaction {
+    AssetMint { ..., },
+    AssetTransfer { ..., },
 }
 ```
 
