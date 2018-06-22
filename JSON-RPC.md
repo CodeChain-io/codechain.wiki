@@ -28,6 +28,7 @@ In the current version, it's only supported through HTTP.
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
   * [net_shareSecret](#net_shareSecret)
+  * [net_isConnected](#net_isConnected)
 ***
  * [devel_getStateTrieKeys](#devel_getstatetriekeys)
  * [devel_getStateTrieValue](#devel_getstatetrievalue)
@@ -461,6 +462,28 @@ Request Example
 Response Example
 ```
 {"jsonrpc":"2.0","result":null,"id":5}
+```
+
+## net_isConnected
+Check whether the connection is established
+
+Params:
+ 1. address: `string`
+ 1. port: `number`
+
+Return Type: bool
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "net_isConnected", "params": ['codechain.example.com', '3485'], "id": 6}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":true,"id":6}
 ```
 
 ## devel_getStateTrieKeys
