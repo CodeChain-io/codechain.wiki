@@ -5,7 +5,7 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 
 * [[Roadmap]]
 
-# Test
+# Specification
 * [[CodeChain Account]]
 * [[CodeChain Address]]
 * [[CodeChain Coin]]
@@ -26,6 +26,6 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
   * [[Digital Signature]]
 * [[JSON RPC]]
 
-# Contributing
+# Test
 * [[Unit Tests]]
 * [[Integration Tests]]
