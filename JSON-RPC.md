@@ -27,8 +27,8 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
-  * [net_shareSecret](#net_shareSecret)
-  * [net_isConnected](#net_isConnected)
+  * [net_shareSecret](#net_sharesecret)
+  * [net_isConnected](#net_isconnected)
   * [net_disconnect](#net_disconnect)
 ***
  * [devel_getStateTrieKeys](#devel_getstatetriekeys)
