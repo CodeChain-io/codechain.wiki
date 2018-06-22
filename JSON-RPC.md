@@ -29,6 +29,7 @@ In the current version, it's only supported through HTTP.
 ***
   * [net_shareSecret](#net_shareSecret)
   * [net_isConnected](#net_isConnected)
+  * [net_disconnect](#net_disconnect)
 ***
  * [devel_getStateTrieKeys](#devel_getstatetriekeys)
  * [devel_getStateTrieValue](#devel_getstatetrievalue)
@@ -478,6 +479,28 @@ Request Example
   curl \
     -H 'Content-Type: application/json' \
     -d '{"jsonrpc": "2.0", "method": "net_isConnected", "params": ['codechain.example.com', '3485'], "id": 6}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":true,"id":6}
+```
+
+## net_disconnect
+Disconnect the connection to the given address
+
+Params:
+ 1. address: `string`
+ 1. port: `number`
+
+Return Type: `bool`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "net_disconnect", "params": ['codechain.example.com', '3485'], "id": 6}' \
     localhost:8080
 ```
 
