@@ -27,6 +27,8 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
+  * [net_registerSecret](#net_registerSecret)
+***
  * [devel_getStateTrieKeys](#devel_getstatetriekeys)
  * [devel_getStateTrieValue](#devel_getstatetrievalue)
 
@@ -438,6 +440,16 @@ Response Example
 }],"id":null}
 ```
 
+## net_registerSecret
+Register session to given address.
+
+Params:
+ 1. secret: `string`
+ 3. address: `string`
+ 4. port: `number`
+
+Return Type: null
+ 
 ## devel_getStateTrieKeys
 Gets keys of the state trie with given offset and limit.
 
