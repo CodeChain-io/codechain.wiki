@@ -27,3 +27,4 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 
 # Contributing
 * [[Unit Tests]]
+* [[Integration Tests]]
