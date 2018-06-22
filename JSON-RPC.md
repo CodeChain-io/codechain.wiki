@@ -449,7 +449,20 @@ Params:
  4. port: `number`
 
 Return Type: null
- 
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "net_shareSecret", "params": ['0x8ae3363ccdcc02d8d662d384deefb89d', 'codechain.example.com', '3485'], "id": 5}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":null,"id":5}
+```
+
 ## devel_getStateTrieKeys
 Gets keys of the state trie with given offset and limit.
 
