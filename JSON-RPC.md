@@ -27,7 +27,7 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
-  * [net_registerSecret](#net_registerSecret)
+  * [net_shareSecret](#net_shareSecret)
 ***
  * [devel_getStateTrieKeys](#devel_getstatetriekeys)
  * [devel_getStateTrieValue](#devel_getstatetrievalue)
@@ -440,8 +440,8 @@ Response Example
 }],"id":null}
 ```
 
-## net_registerSecret
-Register session to given address.
+## net_shareSecret
+Share secret to given address.
 
 Params:
  1. secret: `string`
