@@ -19,7 +19,9 @@ All node has the partial path as the first item. The partial path means the path
 Merkle Trie has two types of nodes, Branch Node and Leaf Node.
 
 ### Branch Node
-A Branch Node is a node which has children but doesn't have the value. In Codechain's Merkle Trie, there can be 16 children at most. So branch node is represented as 17 elements tuple. The child which has no child node is null.
+A Branch Node is a node which has children but doesn't have the value. In Codechain's Merkle Trie, there can be 16 children at most. So branch node is represented as 17 elements tuple.
+
+The child which has no child node is null.
 
 | path | child 0 | child 1 | ... | child 14 | child 15 |
 
@@ -27,3 +29,10 @@ A Branch Node is a node which has children but doesn't have the value. In Codech
 A Leaf node is a node which doesn't have the children but has the value. It is represented as 2-tuple in Codechain's Merkle Trie.
 
 | path | value |
+
+## Validity
+CodeChain's Merkle Trie is valid when
+1. All of the prefix of partial path is `0b00000000` or `0b0001`
+1. All of the lengths of a full path to the leaf node is K.
+1. There is no branch node which has no child.
+1. There is no branch node which has only one child.
