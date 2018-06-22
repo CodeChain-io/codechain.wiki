@@ -13,7 +13,7 @@ Codechain's Merkle Trie uses fixed-size path. To guarantee the size of a path, C
 path = blake2b(key, outlen = K)
 ```
 ### Prefix of Path
-All node has the partial path as the first item. The partial path means the path from the parent to the current node. Because of the Branch Node, the partial path is set of nibbles. It means some partial path cannot be represented as bytes. This partial path with an odd number of nibbles is prefixed with `0b0001`. And the partial path with an even number of nibbles is prefixed with `0b00000000`.
+All nodes have the partial path as the first item. The partial path is the path from the parent to the current node. Because of the Branch Node, the partial path is set of nibbles. It means some partial path cannot be represented as bytes. This partial path with an odd number of nibbles is prefixed with `0b0001`. And the partial path with an even number of nibbles is prefixed with `0b00000000`.
 
 ## Nodes
 Merkle Trie has two types of nodes, Branch Node and Leaf Node.
