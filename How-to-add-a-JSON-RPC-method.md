@@ -1,6 +1,6 @@
 ## 1. Choose a module that your method will be placed in.
 
- * **chain** module is for reading or writing blockchain, including parcel queue.
+ * **chain** module is for accessing the blockchain and the parcel queue.
  * **devel** module is for utility functions to debug CodeChain
 
 ## 2. Modify `rpc/src/v1/traits/<module name>.rs`
