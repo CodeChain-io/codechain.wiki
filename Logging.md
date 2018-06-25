@@ -4,7 +4,7 @@ $ RUST_LOG="debug" codechain
 `
 
 `
-$ RUST_LOG="tx=trace, parcel=info" codechain
+$ RUST_LOG="tx=trace,parcel=info" codechain
 `
 
 ## Log Level
