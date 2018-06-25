@@ -24,3 +24,5 @@ fn get_block_hash(&self, block_number: u64) -> Result<Option<H256>> {
 ```
 
 The above implementation is part of `impl Chain for ChainClient`. ChainClient holds `Client` and `Miner` which are the structs for the blockchain and the parcel queue each.
+
+The above shows `chain_getBlockHash` is implemented using `block_hash` function in `Client`.
