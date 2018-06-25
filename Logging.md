@@ -21,4 +21,13 @@ The `debug` level represents the event that is useful for developers not for use
 ## codechain-logger
 ### macros
 CodeChain has the macro for designated log targets, `cerror`, `cwarn`, `cinfo`, `cdebug` and `ctrace`.
-These macros are designed for the designated targets. The targets are described in [log_target](https://github.com/CodeChain-io/codechain/blob/master/util/logger/src/macros.rs)
+These macros are designed for the designated targets.
+
+### How to Add a New Target
+The available targets are described in [log_target](https://github.com/CodeChain-io/codechain/blob/master/util/logger/src/macros.rs).
+You must add new mapping to add a new target.
+```rust
+(TARGET_NAME_IN_CODE) => {
+    "target_name_in_logger"
+};
+```
