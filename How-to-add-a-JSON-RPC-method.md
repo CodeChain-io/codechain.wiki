@@ -5,7 +5,7 @@
 
 ## 2. Modify `rpc/src/v1/traits/<module name>.rs`
 
-`chain_getBlockHash` example:
+`chain_getBlockHash` example ([chain_getBlockHash usage example](https://github.com/CodeChain-io/codechain/wiki/JSON-RPC#chain_getblockhash)):
 ```
 /// Gets the hash of the block with given number.
 # [rpc(name = "chain_getBlockHash")]
