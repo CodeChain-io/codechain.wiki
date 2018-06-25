@@ -1,4 +1,4 @@
-## 1. Choose a module your method will be placed in.
+## 1. Choose a module that your method will be placed in.
 
  * **chain** module is for reading or writing blockchain, including parcel queue.
  * **devel** module is for utility functions to debug CodeChain
