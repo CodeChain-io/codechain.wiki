@@ -27,8 +27,8 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
-  * [miner_getWork](#miner_getWork)
-  * [miner_submitWork](#miner_submitWork)
+  * [miner_getWork](#miner_getwork)
+  * [miner_submitWork](#miner_submitwork)
 ***
   * [net_shareSecret](#net_sharesecret)
   * [net_isConnected](#net_isconnected)
