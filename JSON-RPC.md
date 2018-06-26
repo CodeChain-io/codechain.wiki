@@ -175,13 +175,13 @@ Request Example:
 ```
   curl \
     -H 'Content-Type: application/json' \
-    -d '{"jsonrpc": "2.0", "method": "chain_sendSignedParcel", "params": ["0xf847580ac01101a04added296a0ec211dee378fc5e5979e4c3f35dc224994b6d954686f58600bf28a06899d4abe3241b254a5b461c4459c31e32bf04b96afbbc42a40620bd61d3c56c"], "id": null}' \
+    -d '{"jsonrpc": "2.0", "method": "chain_sendSignedParcel", "params": ["0xf849800a11c201c001a0ab2f74e74344b0b24932c85e29a4039150ae0b9fab17398b7e138a70022fd09ca0364dd6aeee95f45cbd6773c3edc6507d07505f7fbfb5d85ce128d19fa104d2a6"], "id": null}' \
     localhost:8080
 ```
 
 Response Example
 ```
-{"jsonrpc":"2.0","result":"0x535e38a332464a9d4d308504ec33d92e4ea7a44c1141231a98ccdd962e9627b3","id":null}
+{"jsonrpc":"2.0","result":"0x20dced7a95e82cf165bbb7ef111bfda24b664e3c3ffd5a255e970300eea5ec56","id":null}
 ```
 
 ## chain_getParcel
