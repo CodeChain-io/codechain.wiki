@@ -9,6 +9,63 @@
 
 In the current version, it's only supported through HTTP.
 
+# List of types
+
+## block object
+
+ - author: `string`
+ - extraData: Array of any
+ - hash: `string`
+ - invoicesRoot: `string`
+ - number: `number`
+ - parcels: Array of `parcel object`
+ - parcelsRoot: `string`
+ - parentHash: `string`
+ - score: `number`
+ - seal: Array of `string`
+ - stateRoot: `string`
+ - timestamp: `number`
+
+## parcel object
+
+ - blockHash: `string`
+ - blockNumber: `number`
+ - fee: `string`
+ - hash: `string`
+ - networkId: `number`
+ - nonce: `string`
+ - parcelIndex: `number`
+ - r: `string`
+ - s: `string`
+ - v: `number`
+ - action: `action object`
+
+## action object
+
+ - action: `string` - "changeShardState" | "payment" | "setRegularKey"
+ - transactions: Array of `transaction object`, exists only for "changeShardState" action
+ - receiver: `string`, exists only for "payment" action
+ - value: `string`, exists only for "payment" action
+ - key: `string`, exists only for "setRegularKey" action
+
+## transaction object
+
+ - type: `string` - "assetMint" | "assetTransfer"
+ - data: `asset mint object` or `asset transfer object`
+
+## asset scheme object
+
+ - amount: `number`
+ - metadata: `string`
+ - registrar: `string` or `null`
+
+## asset object
+
+ - amount: `number`
+ - asset_type: `string`
+ - lock_script_hash: `string`
+ - parameters: Array of `string`
+
 # List of methods
 
  * [ping](#ping)
@@ -108,18 +165,6 @@ Params:
  1. hash: `string`
 
 Return Type: `null` or `block object`
- - author: `string`
- - extraData: Array of any
- - hash: `string`
- - invoicesRoot: `string`
- - number: `number`
- - parcels: Array of `parcel object`
- - parcelsRoot: `string`
- - parentHash: `string`
- - score: `number`
- - seal: Array of `string`
- - stateRoot: `string`
- - timestamp: `number`
 
 Request Example:
 ```
@@ -194,17 +239,6 @@ Params:
  1. parcel hash - `string`
 
 Return Type: `null` or `parcel object`
- - blockHash: `string`
- - blockNumber: `number`
- - fee: `string`
- - hash: `string`
- - networkId: `number`
- - nonce: `string`
- - parcelIndex: `number`
- - r: `string`
- - s: `string`
- - v: `number`
- - transactions: Array of `transaction object`
 
 Request Example
 ```
@@ -244,7 +278,7 @@ Gets a parcel invoice with given hash.
 Params:
  1. parcel hash - `string`
 
-Return Type: `null` or Array of `invoice object`
+Return Type: `null` or Array of string `Success` or `Failed`
 
 Request Example
 ```
@@ -287,9 +321,6 @@ Params:
  1. transaction hash of AssetMintTransaction - `string`
 
 Return Type: `null` or `asset scheme object`
- - amount: `number`
- - metadata: `string`
- - registrar: `string` or `null`
 
 Request Example
 ```
@@ -316,10 +347,6 @@ Params:
  2. index - `number`
 
 Return Type: `null` or `asset object`
- - amount: `number`
- - asset_type: `string`
- - lock_script_hash: `string`
- - parameters: Array of `string`
 
 Request Example
 ```
