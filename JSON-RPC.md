@@ -27,6 +27,8 @@ In the current version, it's only supported through HTTP.
  * [chain_getRegularKey](#chain_getregularkey)
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
+  * [miner_getWork](#miner_getWork)
+***
   * [net_shareSecret](#net_sharesecret)
   * [net_isConnected](#net_isconnected)
   * [net_disconnect](#net_disconnect)
@@ -439,6 +441,30 @@ Response Example
   }],
   "v":0
 }],"id":null}
+```
+
+## miner_getWork
+Returns the hash of the current block, the score and the block number.
+
+Params: No parameters
+
+Return Type: `work object`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "miner_getWork", "params": [], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":{
+  "blockHash": "0x56642f04d519ae3262c7ba6facf1c5b11450ebaeb7955337cfbc45420d573077",
+  "score": 100,
+  "blockNumber": 30,
+},"id":null}
 ```
 
 ## net_shareSecret
