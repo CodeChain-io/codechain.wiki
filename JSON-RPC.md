@@ -28,6 +28,7 @@ In the current version, it's only supported through HTTP.
  * [chain_getPendingParcels](#chain_getpendingparcels)
 ***
   * [miner_getWork](#miner_getWork)
+  * [miner_submitWork](#miner_submitWork)
 ***
   * [net_shareSecret](#net_sharesecret)
   * [net_isConnected](#net_isconnected)
@@ -465,6 +466,28 @@ Response Example
   "score": 100,
   "blockNumber": 30,
 },"id":null}
+```
+
+## miner_submitWork
+Used for submitting a proof-of-work solution.
+
+Params:
+ 1. nonce: `string`
+ 1. powHash: `string`
+
+Return Type: `bool`
+
+Request Example
+```
+  curl \
+    -H 'Content-Type: application/json' \
+    -d '{"jsonrpc": "2.0", "method": "miner_submitWork", "params": ["0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef", "0x56642f04d519ae3262c7ba6facf1c5b11450ebaeb7955337cfbc45420d573077"], "id": null}' \
+    localhost:8080
+```
+
+Response Example
+```
+{"jsonrpc":"2.0","result":true,"id":6}
 ```
 
 ## net_shareSecret
