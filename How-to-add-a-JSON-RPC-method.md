@@ -12,7 +12,7 @@
 fn get_block_hash(&self, u64) -> Result<Option<H256>>;
 ```
 
-The above declaration is part of `pub trait Chain`. It creates the RPC endpoint to "chain_getBlockHash" which receives `u64` parameter. All of the parameters must be the serde-Serializable. See files in `src/rpc/v1/types/` directory.
+The above declaration is a part of the `pub trait Chain`. It creates the RPC endpoint to "chain_getBlockHash" which receives `u64` parameter. All of the parameters must be serde-Serializable. See files in the `src/rpc/v1/types/` directory.
 
 ## 3. Modify `rpc/src/v1/impls/<module name>.rs`
 
@@ -23,6 +23,6 @@ fn get_block_hash(&self, block_number: u64) -> Result<Option<H256>> {
 }
 ```
 
-The above implementation is part of `impl Chain for ChainClient`. ChainClient holds `Client` and `Miner` which are the structs for the blockchain and the parcel queue each.
+The above implementation is a part of the `impl Chain for ChainClient`. ChainClient holds `Client` and `Miner` which are structs for both the blockchain and the parcel queue.
 
-The above shows `chain_getBlockHash` is implemented using `block_hash` function in `Client`.
+The above shows `chain_getBlockHash`, which is implemented using the `block_hash` function in `Client`.
