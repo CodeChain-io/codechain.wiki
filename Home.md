@@ -1,10 +1,6 @@
 # CodeChain
 CodeChain is a programmable blockchain supporting multiple asset types. You can instantly create new digital assets and use them for your services.
 
-# Schedule
-
-* [[Roadmap]]
-
 # Specification
 * [[CodeChain Account]]
 * [[CodeChain Address]]
@@ -33,3 +29,6 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 # Test
 * [[Unit Tests]]
 * [[Integration Tests]]
+
+# Schedule
+* [[Roadmap]]
