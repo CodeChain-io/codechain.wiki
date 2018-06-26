@@ -235,8 +235,8 @@ Response Example
 },"id":null}
 ```
 
-## chain_getParcelInvoices
-Gets parcel invoices with given hash.
+## chain_getParcelInvoice
+Gets a parcel invoice with given hash.
 
 Params:
  1. parcel hash - `string`
@@ -247,13 +247,13 @@ Request Example
 ```
   curl \
     -H 'Content-Type: application/json' \
-    -d '{"jsonrpc": "2.0", "method": "chain_getParcelInvoices", "params": ["0x32475166eaf40ab2f35e65b079da13a8e47406a3a427f647b094de3cbbf354d9"], "id": null}' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getParcelInvoice", "params": ["0xad708d48755ac36685280a45ec213941e21c41644c781bf2f487fd6c7e4b2ebb"], "id": null}' \
     localhost:8080
 ```
 
 Response Example
 ```
-{"jsonrpc":"2.0","result":[{"outcome":"Success"}],"id":null}
+{"jsonrpc":"2.0","result":["Success"],"id":null}
 ```
 
 ## chain_getTransactionInvoice
@@ -262,8 +262,7 @@ Gets transaction invoice with given hash
 Params:
  1. transaction hash - `string`
 
-Return Type: `null` or `invoice object`
- - outcome: `Success` or `Failed`
+Return Type: `null` or string `Success` or `Failed`
 
 Request Example
 ```
@@ -275,7 +274,7 @@ Request Example
 
 Response Example
 ```
-{"jsonrpc":"2.0","result":{"outcome":"Success"},"id":null}
+{"jsonrpc":"2.0","result":"Success","id":null}
 ```
 
 ## chain_getAssetScheme
