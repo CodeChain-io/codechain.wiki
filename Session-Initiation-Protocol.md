@@ -12,8 +12,6 @@ A node should remove information if the request fails several times. The node mi
 
 ECDH messages generate a shared-secret between arbitrary nodes. Both initiator and recipient must generate a random key pair using secp256k1. Due to the limitation of ECDH, it is still vulnerable to a man-in-the-middle-attack.
 
-`Trent` messages are used to generate a shared-secret between an arbitrary node and a registered node. Registered nodes are nodes who have registered their public keys on the blockchain.
-
 Connection messages are used to share a session-key when a shared-secret already exists between nodes. A session-key is a pair of shared-secret and session-name. A session-name, a 128 bits random string, will be used to generate initialization vector of AES256.
 
 The nonce must be used only once to prevent a replay attack.
@@ -29,9 +27,6 @@ Body := ConnectionRequestId . ConnectionRequest
         | EcdhRequestId . ECDHRequest
 	| EcdhAllowedId . ECDHAllowed
 	| EcdhDeniedId . reason
-	| TrentRequestId . TrentRequest
-	| TrentAllowedId . TrentAllowed
-	| TrentDeniedId . reason
 
 ConnectionRequestId = 0x01
 ConnectionAllowedId = 0x02
@@ -39,18 +34,12 @@ ConnectionDeniedId = 0x03
 EcdhRequestId = 0x04
 EcdhAllowedId = 0x05
 EcdhDeniedId = 0x06
-TrentRequestId = 0x04
-TrentAllowedId = 0x05
-TrentDeniedId = 0x06
 
 ConnectionRequest := aes256(rlp(temporary-session-name), (shared-secret * ZERO))
 ConnectionAllowed := aes256(rlp(session-name), (shared-secret * temporary-session-name))
 
 ECDHRequest := ephemeral-public-key-of-initiator
 ECDHAllowed := ephemeral-public-key-of-recipient
-
-TrentRequest := encrypt(temporary-shared-secret, recipient’s-public-key)
-TrentAllowed := aes256(shared-secret, temporary-shared-secret)
 
 version = u64
 seq = u64
