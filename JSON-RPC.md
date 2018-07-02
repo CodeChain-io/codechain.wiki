@@ -71,7 +71,7 @@ In the current version, it's only supported through HTTP.
  * [ping](#ping)
 ***
  * [chain_getBestBlockNumber](#chain_getbestblocknumber)
- * [chain_getBestBlockInfo](#chain_getbestblockinfo) (not implemented yet)
+ * [chain_getBestBlockId](#chain_getbestblockid) (not implemented yet)
  * [chain_getBlockHash](#chain_getblockhash)
  * [chain_getBlockByHash](#chain_getblockbyhash)
  * [chain_sendSignedParcel](#chain_sendsignedparcel)
@@ -138,7 +138,7 @@ Response Example
 {"jsonrpc":"2.0","result":1,"id":null}
 ```
 
-## chain_getBestBlockInfo
+## chain_getBestBlockId
 (not implemented yet) Gets the number and the hash of the best block.
 
 Params: No parameters
@@ -149,7 +149,7 @@ Request Example
 ```
   curl \
     -H 'Content-Type: application/json' \
-    -d '{"jsonrpc": "2.0", "method": "chain_getBestBlockInfo", "params": [], "id": null}' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getBestBlockId", "params": [], "id": null}' \
     localhost:8080
 ```
 
