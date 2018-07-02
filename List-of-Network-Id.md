@@ -1,5 +1,5 @@
 A network id is included in [Parcel](Parcel) to prevent the replay attack. Also, first 3 characters of [CodeChain Address](CodeChain-Address) indicates network id, that prevents human errors.
 
-* CodeChain mainnet: `0xCA`
-* CodeChain testnet: `0xFE`
+* CodeChain mainnet: `0xCA` (`202` in decimal)
+* CodeChain testnet: `0xFE` (`254` in decimal)
 
