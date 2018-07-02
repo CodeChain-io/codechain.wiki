@@ -70,7 +70,7 @@ In the current version, it's only supported through HTTP.
 
  * [ping](#ping)
 ***
- * [chain_getBlockNumber](#chain_getblocknumber)
+ * [chain_getBestBlockNumber](#chain_getbestblocknumber)
  * [chain_getBestBlockInfo](#chain_getbestblockinfo) (not implemented yet)
  * [chain_getBlockHash](#chain_getblockhash)
  * [chain_getBlockByHash](#chain_getblockbyhash)
@@ -118,7 +118,7 @@ Response Example
 {"jsonrpc":"2.0","result":"pong","id":null}
 ```
 
-## chain_getBlockNumber
+## chain_getBestBlockNumber
 Gets number of the best block.
 
 Params: No parameters
@@ -129,7 +129,7 @@ Request Example
 ```
   curl \
     -H 'Content-Type: application/json' \
-    -d '{"jsonrpc": "2.0", "method": "chain_getBlockNumber", "params": [], "id": null}' \
+    -d '{"jsonrpc": "2.0", "method": "chain_getBestBlockNumber", "params": [], "id": null}' \
     localhost:8080
 ```
 
