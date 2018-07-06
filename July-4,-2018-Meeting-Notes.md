@@ -6,7 +6,7 @@
 * Location: 17F, 364, Gangnam-daero, Gangnam-gu, Seoul, Korea
 * Attendees: Kwang Yul Seo (Kodebox), Joon-Mo Yang (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox) Gilyoung Kim (Kodebox), Dongjun Lee, Daehyun Paik, Geosung Lee, Jun Beom Lee
 
-## Agenda
+## Minutes
 
 1. Opening, welcome and roll call
   * Opening of the meeting (Kwang Yul Seo)
