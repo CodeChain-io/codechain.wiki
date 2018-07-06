@@ -1,4 +1,4 @@
-# Agenda for the 1st meeting of CodeChain
+# CodeChain developers meeting
 
 * Host: Kodebox
 * Date: Wed July 4th, 2018
