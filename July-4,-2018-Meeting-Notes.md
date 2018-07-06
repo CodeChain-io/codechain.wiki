@@ -21,7 +21,7 @@
 | Repair broken snapshots [#219](https://github.com/CodeChain-io/codechain/issues/219) | Joon-Mo Yang |
 | Add params hash to genesis header [#318](https://github.com/CodeChain-io/codechain/issues/318) | Seulgi Kim |
 
-4. Code reviews
+4. Code review
   * Add getBestBlockId RPC method [#320](https://github.com/CodeChain-io/codechain/pull/320)
   * Upgrade CodeChain SDK to 0.1.0-alpha.9 [#14](https://github.com/CodeChain-io/codechain-explorer/pull/14)
 
