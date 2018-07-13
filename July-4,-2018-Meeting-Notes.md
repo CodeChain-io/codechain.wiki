@@ -4,7 +4,8 @@
 * Date: Wed July 4th, 2018
 * Time: 19:00 - 21:00 KST
 * Location: 17F, 364, Gangnam-daero, Gangnam-gu, Seoul, Korea
-* Attendees: Kwang Yul Seo (Kodebox), Joon-Mo Yang (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox) Gilyoung Kim (Kodebox), Dongjun Lee, Daehyun Paik, Geosung Lee, Jun Beom Lee
+* Attendees: 10
+  * Kwang Yul Seo (Kodebox), Joon-Mo Yang (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox) Gilyoung Kim (Kodebox), Dongjun Lee, Daehyun Paik, Geosung Lee, Jun Beom Lee
 
 ## Minutes
 
