@@ -13,6 +13,10 @@
 * Add block size limit [#130](https://github.com/CodeChain-io/codechain/issues/130)
 * Prioritize parcels according to fee per byte [#361](https://github.com/CodeChain-io/codechain/issues/361)
 
+## Sharding
+* Make one parcel modifies multiple shards [#157](https://github.com/CodeChain-io/codechain/issues/157)
+* Implement static shard validators [#222](https://github.com/CodeChain-io/codechain/issues/222)
+
 ## Sync
 * Snapshot synchronization [#144](https://github.com/CodeChain-io/codechain/issues/144)
 * Repair broken snapshots [#219](https://github.com/CodeChain-io/codechain/issues/219)
