@@ -6,7 +6,7 @@
 * Adjust block interval [#360](https://github.com/CodeChain-io/codechain/issues/360)
 
 ## Account
-* Add --password command line option [#395](https://github.com/CodeChain-io/codechain/issues/395)
+* ~~Add --password command line option [#395](https://github.com/CodeChain-io/codechain/issues/395)~~
 * Add --unlock command line option [#396](https://github.com/CodeChain-io/codechain/issues/396)
 
 ## Verification
