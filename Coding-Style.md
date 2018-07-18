@@ -44,17 +44,17 @@ pub use self::extension::Extension as KademliaExtension;
 
 # Formatting Tool
 
-Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2018-05-07 version of `rustfmt`.
+Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2018-07-17 version of `rustfmt`.
 
 ```
-rustup toolchain install nightly-2018-05-07
-rustup component add rustfmt-preview --toolchain nightly-2018-05-07
+rustup toolchain install nightly-2018-07-17
+rustup component add rustfmt-preview --toolchain nightly-2018-07-17
 ```
 
 To run `rustfmt`,
 
 ```sh
-cargo +nightly-2018-05-07 fmt
+cargo +nightly-2018-07-17 fmt
 ```
 
 ### post-commit Git Hook
@@ -63,5 +63,5 @@ It's recommended to put the below script file to `.git/hooks/post-commit` or ano
 
 ```sh
 #!/bin/sh
-cargo +nightly-2018-05-07 fmt -- --write-mode=diff
+cargo +nightly-2018-07-17 fmt -- --check
 ```
