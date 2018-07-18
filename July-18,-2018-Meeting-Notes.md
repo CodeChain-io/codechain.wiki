@@ -15,7 +15,7 @@
 
 2. [Schnorr Signature](https://docs.google.com/presentation/d/1WAdItc2xJXn4o52-IaCRZE43rYC1TUCRTM1Rdfu5cS0/edit?usp=sharing) (Kwang Yul Seo)
 
-Kwang Yul Seo gave a brief introduction to Schnorr Signature and explained its advantages over ECDSA. CodeChain team is experimenting with Schnorr Signature because it natively supports k-of-k multi-signature with key aggregation. [#258](https://github.com/CodeChain-io/codechain/issues/258) is an umbrella issue for Schnorr Signature.
+Kwang Yul Seo gave a brief introduction to Schnorr Signature and explained its advantages over ECDSA. CodeChain team is experimenting with Schnorr Signature because it natively supports k-of-k multi-signature with key aggregation. [#258](https://github.com/CodeChain-io/codechain/issues/258) is the umbrella issue for Schnorr Signature.
 
 3. Discussions
 
