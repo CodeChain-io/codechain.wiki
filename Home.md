@@ -7,6 +7,7 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 * [[Meeting Notes]]
 * [[Coding Style]]
 * [[Logging]]
+* [[How to use the RlpStream]]
 
 # Test
 * [[Unit Tests]]
