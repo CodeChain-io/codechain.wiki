@@ -10,8 +10,8 @@
 * Add --unlock command line option [#396](https://github.com/CodeChain-io/codechain/issues/396)
 
 ## Verification
-* Add block size limit [#130](https://github.com/CodeChain-io/codechain/issues/130)
-* Prioritize parcels according to fee per byte [#361](https://github.com/CodeChain-io/codechain/issues/361)
+* ~~Add block size limit [#130](https://github.com/CodeChain-io/codechain/issues/130)~~
+* ~~Prioritize parcels according to fee per byte [#361](https://github.com/CodeChain-io/codechain/issues/361)~~
 
 ## Sharding
 * Make one parcel modifies multiple shards [#157](https://github.com/CodeChain-io/codechain/issues/157)
