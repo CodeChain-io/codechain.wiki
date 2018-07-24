@@ -84,7 +84,7 @@ assert_eq!(Ok(1_u8), rlp.at(2).and_then(|e| UntrustedRlp::as_val(&e)));
 
 The decode function receives UntrustedRlp and creates an object. By using functions that were used above, `decode` can be implemented easily.
 
-```
+```rust
 impl Decodable for Block {
    fn decode(rlp: &UntrustedRlp) -> Result<Self, DecoderError> {
        Ok(Block {
