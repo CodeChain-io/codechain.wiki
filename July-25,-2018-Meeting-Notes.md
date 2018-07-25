@@ -17,9 +17,15 @@
 
 * [CodeChain SDK](https://docs.google.com/presentation/d/1Joz_b1AcmDTfyitOdG0ol_3535m2ggwfNu5L6Uqx0-g/edit?usp=sharing) (JinGyeong Jeong)
 
+JinGyeong Jeong explained the key concepts of CodeChain and showed how to use CodeChain JavaScript SDK with code examples.
+
 * [Merkle Trie](https://docs.google.com/presentation/d/1lAFiD2XBAwJOymjAwt2d5dTE28-YuunkAZjtG9bUDSQ/edit?usp=sharing) (Geunwoo Kim)
 
+Geunwoo Kim presented his recent work on [Merkle Trie](https://github.com/CodeChain-io/codechain/blob/master/spec/Merkle-Trie.md). He explained the key differences between CodeChain's Merkle Trie and Ethereum's Merkle Patricia Trie.
+
 * [Stratum Protocols](https://docs.google.com/presentation/d/1oXj0NDdO6TZN9Cbfj6YvdDbxcxWdj3nqAbvjBL-lmg0/edit#slide=id.p) (Dongjun Lee)
+
+Dongjun Lee gave a lightning talk on Stratum Protocol. He explained the motivation behind the Stratum protocol and showed how it has evolved from Bitcoin to Ethereum.
 
 3. Discussions
 
