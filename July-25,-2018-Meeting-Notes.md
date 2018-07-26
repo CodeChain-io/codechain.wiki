@@ -28,6 +28,8 @@ Geunwoo Kim presented his recent work on [Merkle Trie](https://github.com/CodeCh
 Dongjun Lee gave a lightning talk on Stratum Protocol. He explained the motivation behind the Stratum protocol and showed how it has evolved from Bitcoin to Ethereum.
 
 3. Discussions
+ * Disable devel RPC methods by default for release build [#410](https://github.com/CodeChain-io/codechain/issues/410)
+ * Why does CodeChain stratum protocol need subscribe/authorize methods? Need more investigation.
 
 4. Code review
   * Add Stratum specification [#484](https://github.com/CodeChain-io/codechain/pull/484)
