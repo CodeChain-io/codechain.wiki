@@ -5,7 +5,7 @@
 * Time: 19:00 - 21:00 KST
 * Location: 17F, 364, Gangnam-daero, Gangnam-gu, Seoul, Korea
 * Attendees: 15
-  * Kwang Yul Seo (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox) Gilyoung Kim (Kodebox), Seung Woo Kim (Kodebox), Geunwoo Kim (Kodebox), Dongjun Lee, Daehyun Paik, Geosung Lee, Ji Young Song (SKT), 황태승 (SKT), 장현규 (SKT), 김문수 (SKT), 김민준 (Spoqa)
+  * Kwang Yul Seo (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox) Gilyoung Kim (Kodebox), Seung Woo Kim (Kodebox), Geunwoo Kim (Kodebox), Dongjun Lee, Daehyun Paik, Geosung Lee, Ji Young Song (SKT), Hwang Tae Seung (SKT), Jang Hyun Gyu (SKT), 김문수 (SKT), 김민준 (Spoqa)
 
 ## Minutes
 
