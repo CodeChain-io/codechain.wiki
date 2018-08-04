@@ -13,27 +13,29 @@
   * Opening of the meeting (Kwang Yul Seo)
   * Introduction of new attendees
 
-2. Presentations
+2. CodeChain Weekly
+Gilyoung Kim gave a presentation about CodeChain's updates that happened in the past week.
+* [CodeChain Weekly](https://docs.google.com/presentation/d/1yghxgACHZ3zBU9Ai7wZzaZ9LubRzxNKxfSBFiJjMOqs/edit?usp=sharing)
+
+3. Presentations
 
 * [CodeChain SDK](https://docs.google.com/presentation/d/1Joz_b1AcmDTfyitOdG0ol_3535m2ggwfNu5L6Uqx0-g/edit?usp=sharing) (JinGyeong Jeong)
 
 JinGyeong Jeong explained the key concepts of CodeChain and showed how to use CodeChain JavaScript SDK with code examples.
 
-* [Merkle Trie](https://docs.google.com/presentation/d/1lAFiD2XBAwJOymjAwt2d5dTE28-YuunkAZjtG9bUDSQ/edit?usp=sharing) (Geunwoo Kim)
+* [How To Add A New Parcel Action](https://docs.google.com/presentation/d/13uNLYgdTJiGICwVvfNRIcut2xYT-j7zgo55Q8P0lpw0/edit?usp=sharing) (Park Juhyung)
+Park Juhyung introduced a new parcel action that can be used on CodeChain. As an example, he explained how to set a regular key.
 
-Geunwoo Kim presented his recent work on [Merkle Trie](https://github.com/CodeChain-io/codechain/blob/master/spec/Merkle-Trie.md). He explained the key differences between CodeChain's Merkle Trie and Ethereum's Merkle Patricia Trie.
+Kwang Yul Seo presented the concept of tokens having ownership to other tokens. This is called [Composable Tokens](https://docs.google.com/presentation/d/1_TxUK6YdjysT9wrIrJ_eHVpbaRInE1kvQfzMVZHTn4Q/edit?usp=sharing).
 
-* [Stratum Protocols](https://docs.google.com/presentation/d/1oXj0NDdO6TZN9Cbfj6YvdDbxcxWdj3nqAbvjBL-lmg0/edit#slide=id.p) (Dongjun Lee)
-
-Dongjun Lee gave a lightning talk on Stratum Protocol. He explained the motivation behind the Stratum protocol and showed how it has evolved from Bitcoin to Ethereum.
+Seulgi Kim compared and contrasted Storage State technologies amongst different blockchains, including Bitcoin, Ethereum, and even CodeChain.
 
 3. Discussions
- * Disable devel RPC methods by default for release build [#410](https://github.com/CodeChain-io/codechain/issues/410)
- * Why does CodeChain stratum protocol need subscribe/authorize methods? Need more investigation.
+ * Discussed potential attack vectors of PoW.
+ * How to improve manual involving Tendermint configuration.
 
 4. Code review
-  * Add Stratum specification [#484](https://github.com/CodeChain-io/codechain/pull/484)
-  * Add support for custom action [#483](https://github.com/CodeChain-io/codechain/pull/483)
-  * Triehash & Triedb [#472](https://github.com/CodeChain-io/codechain/pull/472)
+  * Disable stratum when internal sealing is used [#538](https://github.com/CodeChain-io/codechain/pull/538)
+  * Implement JSON RPC net_getPort [#536](https://github.com/CodeChain-io/codechain/pull/536)
 
 5. Adjournment
