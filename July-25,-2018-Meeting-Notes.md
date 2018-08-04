@@ -9,11 +9,11 @@
 
 ## Minutes
 
-1. Opening, welcome and roll call
+### 1. Opening, welcome and roll call
   * Opening of the meeting (Kwang Yul Seo)
   * Introduction of new attendees
 
-2. Presentations
+### 2. Presentations
 
 * [CodeChain SDK](https://docs.google.com/presentation/d/1Joz_b1AcmDTfyitOdG0ol_3535m2ggwfNu5L6Uqx0-g/edit?usp=sharing) (JinGyeong Jeong)
 
@@ -27,13 +27,13 @@ Geunwoo Kim presented his recent work on [Merkle Trie](https://github.com/CodeCh
 
 Dongjun Lee gave a lightning talk on Stratum Protocol. He explained the motivation behind the Stratum protocol and showed how it has evolved from Bitcoin to Ethereum.
 
-3. Discussions
+### 3. Discussions
  * Disable devel RPC methods by default for release build [#410](https://github.com/CodeChain-io/codechain/issues/410)
  * Why does CodeChain stratum protocol need subscribe/authorize methods? Need more investigation.
 
-4. Code review
+### 4. Code review
   * Add Stratum specification [#484](https://github.com/CodeChain-io/codechain/pull/484)
   * Add support for custom action [#483](https://github.com/CodeChain-io/codechain/pull/483)
   * Triehash & Triedb [#472](https://github.com/CodeChain-io/codechain/pull/472)
 
-5. Adjournment
+### 5. Adjournment
