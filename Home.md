@@ -15,6 +15,10 @@ Currently, we are preparing our testnet. Check out our [[Roadmap]].
 * [[Logging]]
 * [[How to Encode and Decode in Rlp]]
 
+# Documentation
+* [API Document](https://api.codechain.io/)
+# [Manual](https://codechain.readthedocs.io/en/latest/)
+
 # Test
 * [[Unit Tests]]
 * [[Integration Tests]]
