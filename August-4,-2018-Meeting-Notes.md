@@ -9,15 +9,15 @@
 
 ## Minutes
 
-### Opening, welcome and roll call
+### 1. Opening, welcome and roll call
 
 Opening of the first hackathon hosted by CodeChain (Kwang Yul Seo). Unlike previous meetups, where developers barely had any time to get any serious work done, this hackathon allowed external contributors to gather with core developers of CodeChain to share ideas and code with each other. Lunch was spectacular as well.
 
-### CodeChain Weekly
+### 2. CodeChain Weekly
 Gilyoung Kim gave a presentation about CodeChain's updates that happened in the past week.
 * [CodeChain Weekly](https://docs.google.com/presentation/d/1yghxgACHZ3zBU9Ai7wZzaZ9LubRzxNKxfSBFiJjMOqs/edit?usp=sharing)
 
-### Presentations
+### 3. Presentations
 * [How To Add A New Parcel Action](https://docs.google.com/presentation/d/13uNLYgdTJiGICwVvfNRIcut2xYT-j7zgo55Q8P0lpw0/edit?usp=sharing) (Park Juhyung)
 Park Juhyung introduced a new parcel action that can be used on CodeChain. As an example, he explained how to set a regular key.
 
@@ -25,12 +25,12 @@ Park Juhyung introduced a new parcel action that can be used on CodeChain. As an
 
 * Seulgi Kim compared and contrasted Storage State technologies amongst different blockchains, including Bitcoin, Ethereum, and even CodeChain.
 
-### Discussions
+### 4. Discussions
  * Discussed potential attack vectors of PoW.
  * How to improve manual involving Tendermint configuration.
 
-### Code review
+### 5. Code review
   * Disable stratum when internal sealing is used [#538](https://github.com/CodeChain-io/codechain/pull/538)
   * Implement JSON RPC net_getPort [#536](https://github.com/CodeChain-io/codechain/pull/536)
 
-### Adjournment
+### 6. Adjournment
