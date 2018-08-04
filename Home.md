@@ -17,7 +17,7 @@ Currently, we are preparing our testnet. Check out our [[Roadmap]].
 
 # Documentation
 * [API Document](https://api.codechain.io/)
-# [Manual](https://codechain.readthedocs.io/en/latest/)
+* [Manual](https://codechain.readthedocs.io/en/latest/)
 
 # Test
 * [[Unit Tests]]
