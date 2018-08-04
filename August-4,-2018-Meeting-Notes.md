@@ -18,8 +18,8 @@ Gilyoung Kim gave a presentation about CodeChain's updates that happened in the 
 * [CodeChain Weekly](https://docs.google.com/presentation/d/1yghxgACHZ3zBU9Ai7wZzaZ9LubRzxNKxfSBFiJjMOqs/edit?usp=sharing)
 
 ### 3. Presentations
-* [How To Add A New Parcel Action](https://docs.google.com/presentation/d/13uNLYgdTJiGICwVvfNRIcut2xYT-j7zgo55Q8P0lpw0/edit?usp=sharing) (Park Juhyung)
-Park Juhyung introduced a new parcel action that can be used on CodeChain. As an example, he explained how to set a regular key.
+* [How To Add A New Parcel Action](https://docs.google.com/presentation/d/13uNLYgdTJiGICwVvfNRIcut2xYT-j7zgo55Q8P0lpw0/edit?usp=sharing)
+Juhyung Park introduced a new parcel action that can be used on CodeChain. As an example, he explained how to set a regular key.
 
 * Kwang Yul Seo presented the concept of tokens having ownership to other tokens. This is called [Composable Tokens](https://docs.google.com/presentation/d/1_TxUK6YdjysT9wrIrJ_eHVpbaRInE1kvQfzMVZHTn4Q/edit?usp=sharing).
 
