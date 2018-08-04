@@ -30,7 +30,8 @@ Juhyung Park introduced a new parcel action that can be used on CodeChain. As an
  * How to improve manual involving Tendermint configuration.
 
 ### 5. Code review
-  * Disable stratum when internal sealing is used [#538](https://github.com/CodeChain-io/codechain/pull/538)
-  * Implement JSON RPC net_getPort [#536](https://github.com/CodeChain-io/codechain/pull/536)
+ * Disable stratum when internal sealing is used [#538](https://github.com/CodeChain-io/codechain/pull/538)
+ * Implement JSON RPC net_getPort [#536](https://github.com/CodeChain-io/codechain/pull/536)
+ * Add error codes to each stratum API [#526](https://github.com/CodeChain-io/codechain/pull/526)
 
 ### 6. Adjournment
