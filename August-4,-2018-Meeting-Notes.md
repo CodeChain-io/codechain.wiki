@@ -10,8 +10,9 @@
 ## Minutes
 
 1. Opening, welcome and roll call
-  * Opening of the meeting (Kwang Yul Seo)
-  * Introduction of new attendees
+  * Opening of the first hackerthon hosted by CodeChain (Kwang Yul Seo)
+  * External contributors gathered to share ideas and code together.
+  * Lunch was really great as well. 
 
 2. CodeChain Weekly
 Gilyoung Kim gave a presentation about CodeChain's updates that happened in the past week.
