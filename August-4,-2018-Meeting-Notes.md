@@ -1,7 +1,7 @@
 # CodeChain developers meeting
 
 * Host: Kodebox
-* Date: Sat August 25th, 2018
+* Date: Sat August 4th, 2018
 * Time: 10:00 - 19:00 KST
 * Location: 12F, 364, Gangnam-daero, Gangnam-gu, Seoul, Korea
 * Attendees: 14
