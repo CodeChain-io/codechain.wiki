@@ -27,4 +27,4 @@ e.g.,
 ### 4. Code review
  * Add logic to limit expensive operations in scrip [#563](https://github.com/CodeChain-io/codechain/pull/563)
 
-### 6. Adjournment
+### 5. Adjournment
