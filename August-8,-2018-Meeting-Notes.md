@@ -25,6 +25,6 @@ e.g.,
 * student_is_not_admitted_if_mandatory_fields_are_missing
 
 ### 4. Code review
- * Add logic to limit expensive operations in scrip [#563](https://github.com/CodeChain-io/codechain/pull/563)
+ * Add logic to limit expensive operations in script [#563](https://github.com/CodeChain-io/codechain/pull/563)
 
 ### 5. Adjournment
