@@ -1,4 +1,4 @@
-Integration tests are for testing CodeChain application as a whole. Related files are located under `test/` directory, and uses Typescript as script language.
+Integration tests are for testing CodeChain application as a whole. Related files are located under `test/` directory, and written in Typescript.
 
 # Installing Dependencies
 
@@ -9,11 +9,16 @@ yarn install
 
 # Building CodeChain executable
 
-Currently, It requires you to compile in advance to run the tests. The integration tests will directly execute the binary in `target/debug` directory or `target/release` directory.
+Currently, It requires you to compile CodeChain in advance to run the tests. The integration tests will directly execute the binary in `target/debug` directory or `target/release` directory.
+
+(We're going to automate this step in the near future)
 
 ```sh
 # debug
 cargo build
+```
+
+```sh
 # release
 cargo build --release
 ```
@@ -24,6 +29,9 @@ To run integration tests, run following command in integration test directory.
 ```sh
 # debug
 yarn start
+```
+
+```
 # release
 NODE_ENV=production yarn start
 ```
