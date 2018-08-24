@@ -7,11 +7,25 @@ Integration tests are for testing CodeChain application as a whole. Related file
 yarn install
 ```
 
+# Building CodeChain executable
+
+Currently, It requires you to compile in advance to run the tests. The integration tests will directly execute the binary in `target/debug` directory or `target/release` directory.
+
+```sh
+# debug
+cargo build
+# release
+cargo build --release
+```
+
 # Running Tests
 
 To run integration tests, run following command in integration test directory.
-```
+```sh
+# debug
 yarn start
+# release
+NODE_ENV=production yarn start
 ```
 
 # Writing Test
