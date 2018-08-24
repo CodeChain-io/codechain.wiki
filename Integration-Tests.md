@@ -2,7 +2,7 @@ Integration tests are for testing CodeChain application as a whole. Related file
 
 # Installing Dependencies
 
-[yarn](https://yarnpkg.com/lang/en/) is used for a package manager. To install dependencies, run following command in the `test` directory:
+[yarn](https://yarnpkg.com/lang/en/) is the package manager we use. To install dependencies, run the following command in the `test` directory:
 ```
 yarn install
 ```
