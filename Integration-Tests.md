@@ -2,7 +2,7 @@ Integration tests are for testing CodeChain application as a whole. Related file
 
 # Installing Dependencies
 
-[yarn](https://yarnpkg.com/lang/en/) is used for package manager. To install dependencies, run following command:
+[yarn](https://yarnpkg.com/lang/en/) is used for a package manager. To install dependencies, run following command in the `test` directory:
 ```
 yarn install
 ```
@@ -30,12 +30,12 @@ NODE_ENV=production yarn start
 
 # Writing Test
 
-Simple integration test that sends several parcels and gets invoice from CodeChain is implemented at `src/basic.test.ts`. It would be a good starting point for implementing new tests.
+Simple integration test that sends a parcel and gets an invoice from CodeChain is implemented at `src/basic.test.ts`. It would be a good starting point for implementing new tests.
 
-Writing a integration test involves spawning a new CodeChain process and attaching SDK to it. Helper class for automating this process is defined under `src/helper/spawn.ts`, named `CodeChain`. Some important functions are described below:
+Writing an integration test involves spawning a new CodeChain process and attaching SDK to it. Helper class for automating this process is defined under `src/helper/spawn.ts`, named `CodeChain`. Some important functions are described below:
 
 ### constructor
-Assigns globally unique instance id to this object. Many parameters including secret key is derived from this instance id.
+Assigns globally unique instance id to this object. Many parameters that need to avoid conflict(such as a port number) are derived from this instance id.
 
 ### start
 Spawns a new CodeChain node, and returns Promise that resolves when initialization is completed.
