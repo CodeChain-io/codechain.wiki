@@ -9,9 +9,9 @@ yarn install
 
 # Building CodeChain executable
 
-Currently, It requires you to compile CodeChain in advance to run the tests. The integration tests will directly execute the binary in `target/debug` directory or `target/release` directory.
-
 (We're going to automate this step in the near future)
+
+Currently, it requires you to compile CodeChain in advance to run the tests. The integration tests will directly execute the binary in `target/debug` directory or `target/release` directory.
 
 ```sh
 # debug
