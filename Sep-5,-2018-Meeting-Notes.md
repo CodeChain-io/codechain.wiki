@@ -18,11 +18,11 @@ Gilyoung Kim gave a presentation about CodeChain's updates that happened in the 
 
 #### [TS projects lint & fmt settings](https://docs.google.com/presentation/d/1DcaUGwLzS4pMXmHCzSB56BtFB4vdnC9aa8dVKA6lD0U/edit?usp=sharing)
 
-Juhyung Park presented CodeChain team's new lint/formatting settings for TypeScript project. We use [tslint](https://palantir.github.io/tslint/) for linting and [prettier](https://prettier.io/) for formatting.
+Juhyung Park presented CodeChain team's new lint/formatting settings for TypeScript projects. We use [tslint](https://palantir.github.io/tslint/) for linting and [prettier](https://prettier.io/) for formatting.
 
 #### [How to write integration tests for CodeChain](https://docs.google.com/presentation/d/1krNdQH5yIb1hJl0QlETn30bapPvatHJh9ySXRRj70MY/edit?usp=sharing)
 
-JinGyeong Jeong explained how to run integration tests and how to write a good test case.
+JinGyeong Jeong explained how to run integration tests and how to write a good test case. [test/README.md](https://github.com/CodeChain-io/codechain/tree/master/test) is a good starting point.
 
 ### 4. Code Review
 
