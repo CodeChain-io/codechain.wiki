@@ -4,8 +4,8 @@
 * Date: Wed September 5th, 2018
 * Time: 19:00 - 21:00 KST
 * Location: 45-9, Bongeunsa-ro 22-gil, Gangnam-gu, Seoul, Korea
-* Attendees: 11
-  * Kwang Yul Seo (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox), Gilyoung Kim (Kodebox), Geunwoo Kim (Kodebox), Hyunsik Jeong (Kodebox), Dongjun Lee, Ji Young Song (SKT), SeongChan Lee, Jeon Jeongho
+* Attendees: 12
+  * Kwang Yul Seo (Kodebox), Seulgi Kim (Kodebox), Juhyung Park (Kodebox), JinGyeong Jeong (Kodebox), Gilyoung Kim (Kodebox), Geunwoo Kim (Kodebox), Hyunsik Jeong (Kodebox), Dongjun Lee, Ji Young Song (SKT), SeongChan Lee, Min June Kim (Spoqa), Jeon Jeongho
 
 ## Minutes
 
