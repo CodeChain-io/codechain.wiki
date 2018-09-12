@@ -23,5 +23,5 @@ Currently, we are preparing our testnet. Check out our [[Roadmap]].
 * [[Unit Tests]]
 * [[Integration Tests]]
 
-# Events
+# Developer meetings
 * [[Meeting Notes]]
