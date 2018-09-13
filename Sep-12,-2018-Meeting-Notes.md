@@ -20,13 +20,14 @@ Seulgi Kim introduced the concept of the proof of ownership.
 ### 4. Code Review
 
 #### codechain-miner
-* [Add clone trait for moving value easily](https://github.com/CodeChain-io/codechain-miner/pull/14)
+* [Add a clone trait for moving value easily](https://github.com/CodeChain-io/codechain-miner/pull/14)
+
 #### codechain-cuckoo-miner
-* [Add subcommands for RPC](https://github.com/CodeChain-io/codechain-cuckoo-miner/pull/5)
+* [Add subcommands for the RPC](https://github.com/CodeChain-io/codechain-cuckoo-miner/pull/5)
 
 #### codechain-explorer
-* [Hide parcel section if parcel is empty](https://github.com/CodeChain-io/codechain-explorer/pull/53)
-* [Correct genesis time representation](https://github.com/CodeChain-io/codechain-explorer/pull/54)
-* [Add a title attribute to paymentparcel sender/receiver hash](https://github.com/CodeChain-io/codechain-explorer/pull/55)
+* [Hide the parcel section if a parcel is empty](https://github.com/CodeChain-io/codechain-explorer/pull/53)
+* [Correct the genesis time representation](https://github.com/CodeChain-io/codechain-explorer/pull/54)
+* [Add a title attribute to the sender/receiver hash of the payment parcel](https://github.com/CodeChain-io/codechain-explorer/pull/55)
 
 ### 5. Adjournment
