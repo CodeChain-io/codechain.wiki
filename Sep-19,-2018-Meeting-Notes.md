@@ -15,7 +15,7 @@ Gilyoung Kim gave a presentation about CodeChain's updates that happened in the 
 
 ### 3. Presentations
 
-Juhyung introduced CodeChain Agent, which will facilitate management of multiple nodes of CodeChain. Geunwoo explained the implementation of Helicopter, a tool for distributing free loots to people who own CCC.
+Juhyung introduced [CodeChain Agent](https://docs.google.com/presentation/d/10atjJj9caoryWr9w25MjJoZfj99s-ebkUHXLUWXWzWk/edit?usp=sharing), which will facilitate management of multiple nodes of CodeChain. Geunwoo explained the implementation of [Helicopter](https://docs.google.com/presentation/d/1PVulbb-vKJVE_f4vfbjFekXiCfxcS5f3El9ogC9o03E/edit?usp=sharing), a tool for distributing free loots to people who own CCC.
 
 ### 4. Code Review
 
