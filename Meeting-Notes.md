@@ -1,3 +1,4 @@
+* [[Sep 19, 2018 Meeting Notes]]
 * [[Sep 12, 2018 Meeting Notes]]
 * [[Sep 5, 2018 Meeting Notes]]
 * [[August 22, 2018 Meeting Notes]]
