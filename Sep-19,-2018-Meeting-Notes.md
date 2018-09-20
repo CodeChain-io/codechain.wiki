@@ -10,7 +10,7 @@
 
 ### 1. Opening, welcome and roll call
 
-### 2. [CodeChain Weekly](https://docs.google.com/presentation/d/18Hb1Sa4a1M6NkfaFC5n9q8exnpyR1KVp2kGBOj5KA5E/edit?usp=sharing)
+### 2. [CodeChain Weekly](https://docs.google.com/presentation/d/1wNFLuGJjl7NOukWCPtCULPtQWYcXfV3Xo69AEVHsVns/edit?usp=sharing)
 Gilyoung Kim gave a presentation about CodeChain's updates that happened in the past week.
 
 ### 3. Presentations
