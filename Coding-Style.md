@@ -65,3 +65,11 @@ It's recommended to put the below script file to `.git/hooks/post-commit` or ano
 #!/bin/sh
 cargo +nightly-2018-12-06 fmt -- --check
 ```
+
+# Linting tool
+CodeChain uses [Clippy](https://github.com/rust-lang/rust-clippy) for lint.
+```
+rustup toolchain install nightly-2018-12-06
+rustup component add clippy-preview --toolchain nightly-2018-12-06
+cargo +nightly-2018-12-06 clippy --all --all-targets -- -D warnings
+```
