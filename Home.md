@@ -6,6 +6,9 @@ Currently, we are preparing our testnet. Check out our [[Roadmap]].
 # Specification
 * [Specification](https://github.com/CodeChain-io/codechain/tree/master/spec#specification)
 
+# Release
+* [[Release]]
+
 # Build
 * [[Automated Docker Build]]
 
