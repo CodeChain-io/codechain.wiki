@@ -2,7 +2,7 @@ CodeChain would be published irregularly using the [semver](https://semver.org/)
 You can see all future releases and change logs in [here](https://github.com/CodeChain-io/codechain/releases).
 
 The public APIs of CodeChain are [JSON RPC](https://github.com/CodeChain-io/codechain/blob/master/spec/JSON-RPC.md) and Network Protocol.
-The major version would be increased when one of them is changed without backward compatibility.
+A major version would be released when one of them is changed without backward compatibility.
 
 ## How to release binary
 ### Run release build
