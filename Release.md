@@ -5,6 +5,12 @@ The public APIs of CodeChain are [JSON RPC](https://github.com/CodeChain-io/code
 A major version would be released when one of them is changed without backward compatibility.
 
 ## How to release binary
+
+### Before building the binary
+
+1. Change version in the `Cargo.toml`
+2. Change version in the `codechain.yml`
+
 ### Run release build
 ```
 touch codechain/main.rs # It guarantees to update the commit hash.
