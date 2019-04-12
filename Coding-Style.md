@@ -44,17 +44,17 @@ pub use self::extension::Extension as KademliaExtension;
 
 # Formatting Tool
 
-Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2018-07-17 version of `rustfmt`.
+Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2019-04-11 version of `rustfmt`.
 
 ```
-rustup toolchain install nightly-2018-12-06
-rustup component add rustfmt-preview --toolchain nightly-2018-12-06
+rustup toolchain install nightly-2019-04-11
+rustup component add rustfmt-preview --toolchain nightly-2019-04-11
 ```
 
 To run `rustfmt`,
 
 ```sh
-cargo +nightly-2018-12-06 fmt
+cargo +nightly-2019-04-11 fmt
 ```
 
 ### post-commit Git Hook
@@ -63,13 +63,13 @@ It's recommended to put the below script file to `.git/hooks/post-commit` or ano
 
 ```sh
 #!/bin/sh
-cargo +nightly-2018-12-06 fmt -- --check
+cargo +nightly-2019-04-11 fmt -- --check
 ```
 
 # Linting tool
 CodeChain uses [Clippy](https://github.com/rust-lang/rust-clippy) for lint.
 ```
-rustup toolchain install nightly-2018-12-06
-rustup component add clippy-preview --toolchain nightly-2018-12-06
-cargo +nightly-2018-12-06 clippy --all --all-targets -- -D warnings
+rustup toolchain install nightly-2019-04-11
+rustup component add clippy-preview --toolchain nightly-2019-04-11
+cargo +nightly-2019-04-11 clippy --all --all-targets -- -D warnings
 ```
