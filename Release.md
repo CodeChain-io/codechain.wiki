@@ -10,6 +10,8 @@ A major version would be released when one of them is changed without backward c
 
 1. Change version in the `Cargo.toml`
 2. Change version in the `codechain.yml`
+3. Run `cargo build` to update `Cargo.lock`
+4. Add `Cargo.lock` to the commit
 
 ### Run release build
 ```
