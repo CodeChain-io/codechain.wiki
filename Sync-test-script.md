@@ -1,4 +1,6 @@
-You can test whether the branch contains breaking changes from master using this script. This script simply tries to sync from scratch on both branches and tries to continue to sync on the other branch. Although it doesn't automatically detect state root mismatches, you can easily see the progress stalls.
+You can inspect whether the branch contains breaking changes from master using this script. 
+It simply tries to sync from scratch on both branches and tries to continue to sync on the other branch. 
+Although it doesn't automagically detect state root mismatches, you might inspect easily by seeing the progress stalls or spurious logs.
 
 ```bash
 #/bin/bash
@@ -12,10 +14,15 @@ DB_PATH=$3
 BOOTSTRAP=$4
 JSON_RPC=$5
 
+# sccache makes 'error reading compile response from server' error
+unset RUSTC_WRAPPER
+# clear log
+echo "" > ./cross-sync.log
+
 function best_block_number() {
 	local HOST=$1
 
-	local RESP=`curl --retry 5 --retry-connrefused \
+	local RESP=`curl --retry 5 --retry-connrefused --retry-delay 1 \
 		-s -H 'Content-Type: application/json' \
 		-d '{"jsonrpc": "2.0", "method": "chain_getBestBlockNumber", "params": [], "id": null}' \
 		$HOST`
@@ -47,6 +54,10 @@ function sync_to() {
 	sleep 2
 	while true; do
 		BN=`current_block_number`
+		if [ -z "$BN" ]; then
+			echo "Node doesn't responds" 1>&2
+			exit -1
+		fi
 		if [ "$BN" -ge "$TARGET_BN" ]; then 
 			break
 		fi
@@ -64,18 +75,13 @@ function run(){
 	local SCRATCH=$2
 	local CONTINUE=$3
 
-	# sccache makes 'error reading compile response from server' error
-	unset RUSTC_WRAPPER
-
-	# Sync from scratch with branch SCRATCH
+	# Sync from scratch with branch SCRATCH. This will test sync compatibility.
 	sync_to `upstream_block_number` "$DB_PATH" "$SCRATCH" 0
-
-	# Continue to sync with branch CONTINUE
+	# Continue to sync with branch CONTINUE. This will test it can boot and further sync with existing db.
 	sync_to `upstream_block_number` "$DB_PATH" "$CONTINUE" 60
 }
 
 set -ex
-echo "" > ./cross-sync.log
 run "$DB_PATH-base-remote" "$BASE" "$REMOTE"
 run "$DB_PATH-remote-base" "$REMOTE" "$BASE"
 ```
