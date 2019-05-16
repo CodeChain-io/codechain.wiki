@@ -1,4 +1,4 @@
-We test whether the branch contains breaking changes from master using this script.
+You can test whether the branch contains breaking changes from master using this script. This script simply tries to sync from scratch on both branches and tries to continue to sync on the other branch. Although it doesn't automatically detect state root mismatches, you can easily see the progress stalls.
 
 ```bash
 #/bin/bash
