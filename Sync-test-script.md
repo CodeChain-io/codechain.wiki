@@ -83,6 +83,6 @@ run "$DB_PATH-remote-base" "$REMOTE" "$BASE"
 If your JSONRPC is behind the ssh, you can try forwarding
 ```bash
 ssh ssh -o 'ControlPath ./jsonrpc.ctrl' -fNTM -L 9000:localhost:8080 $SSH_JSON_RPC
-bash cross-sync.sh
+bash cross-sync.sh master feature/blah ./db-synctest 192.168.100.123:3485 localhost:9000
 ssh -o 'ControlPath ./jsonrpc.ctrl' -TO exit $SSH_JSON_RPC
 ```
