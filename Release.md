@@ -4,7 +4,7 @@ You can see all future releases and changelogs in [here](https://github.com/Code
 The public APIs of CodeChain are [JSON RPC](https://github.com/CodeChain-io/codechain/blob/master/spec/JSON-RPC.md) and Network Protocol.
 A major version would be released when one of them is changed without backward compatibility.
 
-## Branches
+## Release Candidates Branches
 The master branch of this repository is the development branch.
 In other words, the branch includes features under development that may be unstable.
 You should use [the released binary](https://github.com/CodeChain-io/codechain/releases) instead of the master branch if you want to use a stable binary.
