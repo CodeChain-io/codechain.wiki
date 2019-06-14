@@ -61,7 +61,7 @@ shasum -a 256 codechain
 ### Compress the binary file
 * Set version
 ```
-CODECHAIN_VERSION="1.0.0"
+CODECHAIN_VERSION="$(./codechain --version | cut -d ' ' -f 2)"
 ```
 * Compress the binary file
 ```
