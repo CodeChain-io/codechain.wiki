@@ -59,7 +59,6 @@ shasum -a 256 codechain
 ```
 
 ### Compress the binary file
-* Set version
 ```
 CODECHAIN_VERSION="$(./codechain --version | cut -d ' ' -f 2)"
 tar cvfz codechain-${CODECHAIN_VERSION}-$(uname -m)-$(echo $(uname) | tr '[:upper:]' '[:lower:]').tar.gz codechain
