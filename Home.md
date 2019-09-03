@@ -18,7 +18,7 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 * [[Logging]]
 * [[How to Encode and Decode in Rlp]]
 * [[Policy and Guidelines]]
-* [[When adding RPCs]]
+* [[Instructions for RPC addition]]
 
 # Documentation
 * [API Document](https://api.codechain.io/)
