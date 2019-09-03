@@ -1,4 +1,4 @@
-When you add some rpcs to the codechain engine, remember to update the other applicable repositories accordingly.
+When you add new rpcs to the codechain engine, remember to update the other applicable repositories accordingly.
 
 ### [codechain-rpc-js](https://github.com/CodeChain-io/codechain-rpc-js)
 ### [codechain-sdk-js](https://github.com/CodeChain-io/codechain-sdk-js)
