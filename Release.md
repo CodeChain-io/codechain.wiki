@@ -37,6 +37,19 @@ Features under development must not be included.
 When the maintainers release a new major version, they would also release the minor version update to give users time to migrate.
 However, the previous version will no longer be maintained, and therefore, there would be no bug fix.
 
+## Release to the Networks
+
+### Beagle
+
+Beagle is a test network to check the CodeChain binary's stability. The binary for Beagle should be built from Release Candidate Branches. We don't need a new version of CodeChain when updating the Beagle network.
+
+### Corgi
+
+Corgi is a test network that has the same environment as the Main network. When updating Corgi, a new CodeChain version must be released as well. A release binary that is used in Corgi but not in the Main network has the "pre-release" tag.
+
+### The Main network
+
+If the release binary used in Corgi has no problems, the same binary will be used in the Main network. Please remove the "pre-release" tag after using the binary in the Main network.
 
 ## How to release binary
 
