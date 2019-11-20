@@ -26,6 +26,9 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 # Research
 * [Research](https://research.codechain.io/)
 
+# Talks
+* [CodeChain TechTalks](https://www.youtube.com/channel/UC89p9fl7DeZiJcrDC_6cuFQ)
+
 # Documentation
 * [API Document](https://api.codechain.io/)
 * [Manual](https://codechain.readthedocs.io/en/latest/)
