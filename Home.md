@@ -23,6 +23,9 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 * [[Instructions for RPC addition]]
 * [[Bug Report]]
 
+# Research
+* [Research](https://research.codechain.io/)
+
 # Documentation
 * [API Document](https://api.codechain.io/)
 * [Manual](https://codechain.readthedocs.io/en/latest/)
