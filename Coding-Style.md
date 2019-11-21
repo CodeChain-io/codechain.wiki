@@ -41,35 +41,3 @@ For example, `kademlia` module exports `Config` and `Extension` as `KademliaConf
 pub use self::config::Config as KademliaConfig;
 pub use self::extension::Extension as KademliaExtension;
 ```
-
-# Formatting Tool
-
-Make sure you run `rustfmt` before pushing changes to the repo. You need to install the nightly-2019-11-06 version of `rustfmt`.
-
-```
-rustup toolchain install nightly-2019-11-06
-rustup component add rustfmt --toolchain nightly-2019-11-06
-```
-
-To run `rustfmt`,
-
-```sh
-cargo +nightly-2019-11-06 fmt
-```
-
-### post-commit Git Hook
-
-It's recommended to put the below script file to `.git/hooks/post-commit` or another hook(such as pre-push). It will let you know the breaking points without modifying any files.
-
-```sh
-#!/bin/sh
-cargo +nightly-2019-11-06 fmt -- --check
-```
-
-# Linting tool
-CodeChain uses [Clippy](https://github.com/rust-lang/rust-clippy) for lint.
-```
-rustup toolchain install nightly-2019-11-06
-rustup component add clippy --toolchain nightly-2019-11-06
-cargo +nightly-2019-10-13 clippy --all --all-targets -- -D warnings
-```
