@@ -1,6 +1,6 @@
 ## 1. Choose a module that your method will be placed in.
 
- * **chain** module is for accessing the blockchain and the parcel queue.
+ * **chain** module is for accessing the blockchain and the transaction queue.
  * **devel** module is for utility functions to debug CodeChain
 
 ## 2. Modify `rpc/src/v1/traits/<module name>.rs`
@@ -23,6 +23,6 @@ fn get_block_hash(&self, block_number: u64) -> Result<Option<H256>> {
 }
 ```
 
-The above implementation is a part of the `impl Chain for ChainClient`. ChainClient holds `Client` and `Miner` which are structs for both the blockchain and the parcel queue.
+The above implementation is a part of the `impl Chain for ChainClient`. ChainClient holds `Client` and `Miner` which are structs for both the blockchain and the transaction queue.
 
 The above shows `chain_getBlockHash`, which is implemented using the `block_hash` function in `Client`.
