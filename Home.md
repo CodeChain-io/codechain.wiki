@@ -3,7 +3,9 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 
 # Specification
 * [Specification](https://github.com/CodeChain-io/codechain/tree/master/spec#specification)
-* [CIPs](https://github.com/CodeChain-io/cips)
+
+# Proposals
+* [CodeChain Research](https://research.codechain.io/)
 
 # Release
 * [[Release]]
@@ -22,9 +24,6 @@ CodeChain is a programmable blockchain supporting multiple asset types. You can 
 * [[Policy and Guidelines]]
 * [[Instructions for RPC addition]]
 * [[Bug Report]]
-
-# Research
-* [Research](https://research.codechain.io/)
 
 # Talks
 * [CodeChain TechTalks](https://www.youtube.com/channel/UC89p9fl7DeZiJcrDC_6cuFQ)
